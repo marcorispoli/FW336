@@ -101,14 +101,8 @@ void EIC_Initialize (void)
     
 
 
-    /* Debouncer enable */
-    EIC_REGS->EIC_DEBOUNCEN = 0x20U;
 
-    /* Event Control Output enable */
-    EIC_REGS->EIC_EVCTRL = 0x20U;
 
-    /* Debouncer Setting */
-    EIC_REGS->EIC_DPRESCALER = EIC_DPRESCALER_PRESCALER0(1UL) | EIC_DPRESCALER_PRESCALER1(1UL) | EIC_DPRESCALER_STATES0_Msk ;
 
     /* Enable the EIC */
     EIC_REGS->EIC_CTRLA |= (uint8_t)EIC_CTRLA_ENABLE_Msk;

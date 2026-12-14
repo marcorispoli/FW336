@@ -52,7 +52,7 @@ void inline ApplicationProtocolLoop(void){
  */
 void ApplicationProtocolCommandHandler(uint8_t cmd, uint8_t d0,uint8_t d1,uint8_t d2,uint8_t d3 ){
     unsigned short tmo,ma;
-    FILSEL_t focus;
+    
     
     switch(cmd){
         case MET_COMMAND_ABORT:  // This is the Library mandatory 
@@ -74,8 +74,8 @@ void ApplicationProtocolCommandHandler(uint8_t cmd, uint8_t d0,uint8_t d1,uint8_
             // Assegnazione dei parametri di controllo
             ma = (unsigned short) d2 + 256 * (unsigned short) d3;
             tmo = (unsigned short) d1 * 1000;
-            focus = (FILSEL_t) d0;
-            if(FilamentSetCurrent(focus, ma, tmo)) MET_Can_Protocol_returnCommandExecuted(0,0);
+            
+            if(FilamentSetTarget(ma, tmo)) MET_Can_Protocol_returnCommandExecuted(0,0);
             else MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_NOT_ENABLED);            
             break;
 

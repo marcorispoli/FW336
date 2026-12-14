@@ -46,9 +46,5 @@
 void EVSYS_Initialize( void )
 {
     /*Event Channel User Configuration*/
-    EVSYS_REGS->EVSYS_USER[46] = EVSYS_USER_CHANNEL(0x1);
 
-    /* Event Channel 0 Configuration */
-    EVSYS_REGS->CHANNEL[0].EVSYS_CHANNEL = EVSYS_CHANNEL_EVGEN(23) | EVSYS_CHANNEL_PATH(2) | EVSYS_CHANNEL_EDGSEL(0) \
-                                    | EVSYS_CHANNEL_RUNSTDBY_Msk ;
 }

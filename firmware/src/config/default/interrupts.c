@@ -154,7 +154,13 @@ extern void USB_OTHER_Handler          ( void ) __attribute__((weak, alias("Dumm
 extern void USB_SOF_HSOF_Handler       ( void ) __attribute__((weak, alias("Dummy_Handler")));
 extern void USB_TRCPT0_Handler         ( void ) __attribute__((weak, alias("Dummy_Handler")));
 extern void USB_TRCPT1_Handler         ( void ) __attribute__((weak, alias("Dummy_Handler")));
-extern void TCC0_Handler               ( void ) __attribute__((weak, alias("Dummy_Handler")));
+extern void TCC0_OTHER_Handler         ( void ) __attribute__((weak, alias("Dummy_Handler")));
+extern void TCC0_MC0_Handler           ( void ) __attribute__((weak, alias("Dummy_Handler")));
+extern void TCC0_MC1_Handler           ( void ) __attribute__((weak, alias("Dummy_Handler")));
+extern void TCC0_MC2_Handler           ( void ) __attribute__((weak, alias("Dummy_Handler")));
+extern void TCC0_MC3_Handler           ( void ) __attribute__((weak, alias("Dummy_Handler")));
+extern void TCC0_MC4_Handler           ( void ) __attribute__((weak, alias("Dummy_Handler")));
+extern void TCC0_MC5_Handler           ( void ) __attribute__((weak, alias("Dummy_Handler")));
 extern void TCC1_OTHER_Handler         ( void ) __attribute__((weak, alias("Dummy_Handler")));
 extern void TCC1_MC0_Handler           ( void ) __attribute__((weak, alias("Dummy_Handler")));
 extern void TCC1_MC1_Handler           ( void ) __attribute__((weak, alias("Dummy_Handler")));
@@ -170,8 +176,11 @@ extern void TCC3_MC1_Handler           ( void ) __attribute__((weak, alias("Dumm
 extern void TCC4_OTHER_Handler         ( void ) __attribute__((weak, alias("Dummy_Handler")));
 extern void TCC4_MC0_Handler           ( void ) __attribute__((weak, alias("Dummy_Handler")));
 extern void TCC4_MC1_Handler           ( void ) __attribute__((weak, alias("Dummy_Handler")));
+extern void TC0_Handler                ( void ) __attribute__((weak, alias("Dummy_Handler")));
 extern void TC1_Handler                ( void ) __attribute__((weak, alias("Dummy_Handler")));
+extern void TC2_Handler                ( void ) __attribute__((weak, alias("Dummy_Handler")));
 extern void TC3_Handler                ( void ) __attribute__((weak, alias("Dummy_Handler")));
+extern void TC4_Handler                ( void ) __attribute__((weak, alias("Dummy_Handler")));
 extern void TC5_Handler                ( void ) __attribute__((weak, alias("Dummy_Handler")));
 extern void PDEC_OTHER_Handler         ( void ) __attribute__((weak, alias("Dummy_Handler")));
 extern void PDEC_MC0_Handler           ( void ) __attribute__((weak, alias("Dummy_Handler")));
@@ -288,13 +297,13 @@ const H3DeviceVectors exception_table=
     .pfnUSB_SOF_HSOF_Handler       = USB_SOF_HSOF_Handler,
     .pfnUSB_TRCPT0_Handler         = USB_TRCPT0_Handler,
     .pfnUSB_TRCPT1_Handler         = USB_TRCPT1_Handler,
-    .pfnTCC0_OTHER_Handler         = TCC0_Handler,
-    .pfnTCC0_MC0_Handler           = TCC0_Handler,
-    .pfnTCC0_MC1_Handler           = TCC0_Handler,
-    .pfnTCC0_MC2_Handler           = TCC0_Handler,
-    .pfnTCC0_MC3_Handler           = TCC0_Handler,
-    .pfnTCC0_MC4_Handler           = TCC0_Handler,
-    .pfnTCC0_MC5_Handler           = TCC0_Handler,
+    .pfnTCC0_OTHER_Handler         = TCC0_OTHER_Handler,
+    .pfnTCC0_MC0_Handler           = TCC0_MC0_Handler,
+    .pfnTCC0_MC1_Handler           = TCC0_MC1_Handler,
+    .pfnTCC0_MC2_Handler           = TCC0_MC2_Handler,
+    .pfnTCC0_MC3_Handler           = TCC0_MC3_Handler,
+    .pfnTCC0_MC4_Handler           = TCC0_MC4_Handler,
+    .pfnTCC0_MC5_Handler           = TCC0_MC5_Handler,
     .pfnTCC1_OTHER_Handler         = TCC1_OTHER_Handler,
     .pfnTCC1_MC0_Handler           = TCC1_MC0_Handler,
     .pfnTCC1_MC1_Handler           = TCC1_MC1_Handler,
@@ -310,11 +319,11 @@ const H3DeviceVectors exception_table=
     .pfnTCC4_OTHER_Handler         = TCC4_OTHER_Handler,
     .pfnTCC4_MC0_Handler           = TCC4_MC0_Handler,
     .pfnTCC4_MC1_Handler           = TCC4_MC1_Handler,
-    .pfnTC0_Handler                = TC0_TimerInterruptHandler,
+    .pfnTC0_Handler                = TC0_Handler,
     .pfnTC1_Handler                = TC1_Handler,
-    .pfnTC2_Handler                = TC2_TimerInterruptHandler,
+    .pfnTC2_Handler                = TC2_Handler,
     .pfnTC3_Handler                = TC3_Handler,
-    .pfnTC4_Handler                = TC4_TimerInterruptHandler,
+    .pfnTC4_Handler                = TC4_Handler,
     .pfnTC5_Handler                = TC5_Handler,
     .pfnPDEC_OTHER_Handler         = PDEC_OTHER_Handler,
     .pfnPDEC_MC0_Handler           = PDEC_MC0_Handler,

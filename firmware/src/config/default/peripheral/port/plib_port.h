@@ -199,14 +199,14 @@
 #define uC_EXT_OUT2_Get()               (((PORT_REGS->GROUP[0].PORT_IN >> 24U)) & 0x01U)
 #define uC_EXT_OUT2_PIN                  PORT_PIN_PA24
 
-/*** Macros for LED_EXT_OUT1 pin ***/
-#define LED_EXT_OUT1_Set()               (PORT_REGS->GROUP[0].PORT_OUTSET = ((uint32_t)1U << 25U))
-#define LED_EXT_OUT1_Clear()             (PORT_REGS->GROUP[0].PORT_OUTCLR = ((uint32_t)1U << 25U))
-#define LED_EXT_OUT1_Toggle()            (PORT_REGS->GROUP[0].PORT_OUTTGL = ((uint32_t)1U << 25U))
-#define LED_EXT_OUT1_OutputEnable()      (PORT_REGS->GROUP[0].PORT_DIRSET = ((uint32_t)1U << 25U))
-#define LED_EXT_OUT1_InputEnable()       (PORT_REGS->GROUP[0].PORT_DIRCLR = ((uint32_t)1U << 25U))
-#define LED_EXT_OUT1_Get()               (((PORT_REGS->GROUP[0].PORT_IN >> 25U)) & 0x01U)
-#define LED_EXT_OUT1_PIN                  PORT_PIN_PA25
+/*** Macros for uC_EXT_OUT1 pin ***/
+#define uC_EXT_OUT1_Set()               (PORT_REGS->GROUP[0].PORT_OUTSET = ((uint32_t)1U << 25U))
+#define uC_EXT_OUT1_Clear()             (PORT_REGS->GROUP[0].PORT_OUTCLR = ((uint32_t)1U << 25U))
+#define uC_EXT_OUT1_Toggle()            (PORT_REGS->GROUP[0].PORT_OUTTGL = ((uint32_t)1U << 25U))
+#define uC_EXT_OUT1_OutputEnable()      (PORT_REGS->GROUP[0].PORT_DIRSET = ((uint32_t)1U << 25U))
+#define uC_EXT_OUT1_InputEnable()       (PORT_REGS->GROUP[0].PORT_DIRCLR = ((uint32_t)1U << 25U))
+#define uC_EXT_OUT1_Get()               (((PORT_REGS->GROUP[0].PORT_IN >> 25U)) & 0x01U)
+#define uC_EXT_OUT1_PIN                  PORT_PIN_PA25
 
 // *****************************************************************************
 /* PORT Group

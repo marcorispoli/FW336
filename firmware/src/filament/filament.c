@@ -25,6 +25,23 @@ static void  FilamentSetStatus(FILSTAT_t status);
 #define SEQ_TARGET  20
 #define SEQ_RUNNING 30
 
+void SyncMode(bool stat){
+   FIL_Data.gpio.synch_mode = stat;
+   FilamentStatusRegister.synch_mode = stat;
+   encodeStatusRegister(&FilamentStatusRegister);   
+}
+
+void SyncTarget(bool stat){
+   FIL_Data.gpio.synch_out = stat;
+   if(stat) uC_EXT_OUT1_Set(); 
+   else uC_EXT_OUT1_Clear();     
+}
+
+bool RequestTarget(void){
+   FIL_Data.gpio.synch_in = uC_EXT_IN1_Get();
+   return FIL_Data.gpio.synch_in;
+}
+
 /**
  * This function set the externa dac 4821 to the 
  * requested value with Gain = 1.
@@ -101,6 +118,7 @@ bool FilamentRMSCurrentSet(unsigned short ma){
     return ris;    
 }
 
+
 void  FilamentSetStatus(FILSTAT_t status){
     FIL_Data.status = status;    
     FilamentStatusRegister.status = (unsigned char) status;
@@ -114,8 +132,11 @@ void FilamentOff(void){
     uC_REFDIS_Set();
     uC_FILON_Clear();
     FilamentRMSCurrentSet(0);    
+    SyncTarget(false);
     return;
 }
+
+
 
 void FilamentInit(void){
     
@@ -130,6 +151,10 @@ void FilamentInit(void){
     FilamentOff();
     FilamentSetFocus(FILSEL_AL);
   
+    // Spegne il synch out per la corrente target
+    SyncMode(false);
+    SyncTarget(false);
+    RequestTarget();
 }
 
 
@@ -178,6 +203,9 @@ void  FilamentSetFocus(FILSEL_t focus){
 
 bool FilamentSetKeeping(FILSEL_t focus){    
     
+    // Sicuramente toglie il synch out
+    SyncTarget(false);
+            
     // Se già in Keeping e riconosciuto allora si ferma qui
     if((focus == FIL_Data.focus.code) && (FIL_Data.focus.fildgn_ptr->detected)&&((FIL_Data.command == FILCMD_KEEPING)||(FIL_Data.status == FILSTAT_KEEPING))){
         if(FIL_Data.rms_current != KEEPING_CURRENT)   FilamentRMSCurrentSet((unsigned short) KEEPING_CURRENT);
@@ -214,10 +242,9 @@ bool FilamentSetKeeping(FILSEL_t focus){
 }
 
 
-ext bool FilamentSetCurrent(FILSEL_t focus, unsigned short target_current, unsigned short timeout_ms){
+ext bool FilamentSetTarget(unsigned short target_current, unsigned short timeout_ms){
     
     // Non attiva un filamento non selezionato e non scaldato
-    if (focus != FIL_Data.focus.code) return false;
     if( (FIL_Data.status != FILSTAT_KEEPING) && (FIL_Data.status != FILSTAT_TARGET)) return false;
     
     // Se già la corrente era in target, ne aggiorna solo il valore o il tmo
@@ -229,6 +256,7 @@ ext bool FilamentSetCurrent(FILSEL_t focus, unsigned short target_current, unsig
         if(FIL_Data.rms_current > target_current){
             FilamentRMSCurrentSet(target_current);
         }else{
+            SyncTarget(false);
             FIL_Data.sequence.step = SEQ_WARMING;     
             FilamentSetStatus(FILSTAT_PROCESSING);
         }
@@ -238,13 +266,14 @@ ext bool FilamentSetCurrent(FILSEL_t focus, unsigned short target_current, unsig
     
     // Inizia la sequenza di attivazione del running.
     FIL_Data.command = FILCMD_TARGET;
-    FIL_Data.sequence.focus = focus;
+    FIL_Data.sequence.focus = FIL_Data.focus.code;
     FIL_Data.sequence.delay = 0;
     FIL_Data.sequence.target_current = target_current;
     FIL_Data.sequence.timeout_ms = timeout_ms;
     
     FIL_Data.sequence.step = SEQ_WARMING;       
     FilamentSetStatus(FILSTAT_PROCESSING);
+    SyncTarget(false);
     return true;
    
 }
@@ -256,6 +285,7 @@ bool FilamentInitializationSequence(bool start){
         if(FIL_Data.command != FILCMD_NONE) return false;
         
         initseq = 1;
+        SyncTarget(false);
         FilamentStatusRegister.detection_procedure = 1;
         encodeStatusRegister(&FilamentStatusRegister);
         
@@ -466,6 +496,7 @@ void Filament15msCallback(void){
             FIL_Data.sequence.step++;
             FilamentSetStatus(FILSTAT_TARGET);
             FIL_Data.sequence.delay = 0; 
+            SyncTarget(true);
             break;
 
         case SEQ_TARGET+1: 
@@ -476,6 +507,7 @@ void Filament15msCallback(void){
                 FIL_Data.command = FILCMD_NONE;
                 FilamentSetStatus(FILSTAT_KEEPING);                   
                 FIL_Data.sequence.delay = 0; 
+                SyncTarget(false);
                 return;                    
             }
 

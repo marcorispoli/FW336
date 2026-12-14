@@ -98,9 +98,6 @@
 
 typedef enum
 {
-    /* External Interrupt Controller Pin 5 */
-    EIC_PIN_5 = 5,
-
     EIC_PIN_MAX = 16
 
 } EIC_PIN;

@@ -61,9 +61,6 @@ void NonMaskableInt_Handler (void);
 void HardFault_Handler (void);
 void RTC_InterruptHandler (void);
 void CAN0_InterruptHandler (void);
-void TC0_TimerInterruptHandler (void);
-void TC2_TimerInterruptHandler (void);
-void TC4_TimerInterruptHandler (void);
 void ADC0_RESRDY_InterruptHandler (void);
 void ADC1_RESRDY_InterruptHandler (void);
 

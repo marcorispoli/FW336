@@ -99,14 +99,22 @@ typedef struct filseq{
     unsigned short timeout_ms;
 }FILSEQ_t;
 
+typedef struct gpio{
+    bool synch_mode;
+    bool synch_out; //!< Target Current Activated
+    bool synch_in;  //!< Request for target current activation
+}_GPIO_t;
 
 typedef struct filament_struct{
     FILSTAT_t status;
     FOCUS_t   focus;
     FILCMD_t  command;
     FILSEQ_t  sequence;
+    _GPIO_t   gpio;
+    
     unsigned short rms_current; 
 }_FILAMENT_t;
+
 
 ext  _FILAMENT_t FIL_Data;
 
@@ -122,7 +130,7 @@ ext void FilamentInit (void);
 
 ext void Filament15msCallback(void);
 
-ext bool FilamentSetCurrent(FILSEL_t focus, unsigned short target_current, unsigned short timeout_ms);
+ext bool FilamentSetTarget(unsigned short target_current, unsigned short timeout_ms);
 ext bool FilamentSetKeeping(FILSEL_t focus);
 ext void FilamentOff(void);
 ext bool FilamentInitializationSequence(bool start);
