@@ -101,25 +101,38 @@ bool FilamentRMSCurrentSet(unsigned short ma){
     return ris;    
 }
 
-void FilamentInit(void){
-    
-    // Azzeramento Vreference
-    FilamentVrefSetG1(0);
-    FilamentVrefSetG2(0);
-    
-    // Inizializza in Off e fuoco A grande
-    FilamentOff();
-    FilamentSetFocus(FILSEL_AL);
-  
-    
-}
-
 void  FilamentSetStatus(FILSTAT_t status){
     FIL_Data.status = status;    
     FilamentStatusRegister.status = (unsigned char) status;
     encodeStatusRegister(&FilamentStatusRegister);
     return;
 }
+
+void FilamentOff(void){
+    FilamentSetStatus(FILSTAT_OFF);
+    FIL_Data.command = FILCMD_NONE;
+    uC_REFDIS_Set();
+    uC_FILON_Clear();
+    FilamentRMSCurrentSet(0);    
+    return;
+}
+
+void FilamentInit(void){
+    
+    // Azzeramento Vreference
+    FilamentVrefSetG1(0);
+    FilamentVrefSetG2(0);
+    
+    FilamentStatusRegister.target_activated = 0;
+    FilamentStatusRegister.synch_mode = 0;
+    
+    // Seleziona il fuoco A grande e lo spegne
+    FilamentOff();
+    FilamentSetFocus(FILSEL_AL);
+  
+}
+
+
 
 void  FilamentSetFocus(FILSEL_t focus){
 
@@ -161,14 +174,7 @@ void  FilamentSetFocus(FILSEL_t focus){
 }
 
 
-void FilamentOff(void){
-    FilamentSetStatus(FILSTAT_OFF);
-    FIL_Data.command = FILCMD_NONE;
-    uC_REFDIS_Set();
-    uC_FILON_Clear();
-    FilamentRMSCurrentSet(0);    
-    return;
-}
+
 
 bool FilamentSetKeeping(FILSEL_t focus){    
     
@@ -188,7 +194,7 @@ bool FilamentSetKeeping(FILSEL_t focus){
     // Se il filamento era spento o non selzionato o non identificato parte da INIT
     if((FIL_Data.status == FILSTAT_OFF) || (FIL_Data.focus.code != focus)|| (!FIL_Data.focus.fildgn_ptr->detected)){
         FIL_Data.sequence.step = SEQ_INIT;   
-        FilamentSetStatus(FILSTAT_INIT);
+        FilamentSetStatus(FILSTAT_PROCESSING);
         return true;
     }
     
@@ -202,7 +208,7 @@ bool FilamentSetKeeping(FILSEL_t focus){
     }
     
     FIL_Data.sequence.step = SEQ_WARMING; 
-    FilamentSetStatus(FILSTAT_WARMING);
+    FilamentSetStatus(FILSTAT_PROCESSING);
     return true;
     
 }
@@ -210,15 +216,12 @@ bool FilamentSetKeeping(FILSEL_t focus){
 
 ext bool FilamentSetCurrent(FILSEL_t focus, unsigned short target_current, unsigned short timeout_ms){
     
-    // Non accende filamenti non identificati
-    if((focus == FILSEL_AS) && (!FIL_Data.focus.filas.detected)) return false;
-    if((focus == FILSEL_AL) && (!FIL_Data.focus.filal.detected)) return false;
-    if((focus == FILSEL_BS) && (!FIL_Data.focus.filbs.detected)) return false;
-    if((focus == FILSEL_BL) && (!FIL_Data.focus.filbl.detected)) return false;
+    // Non attiva un filamento non selezionato e non scaldato
+    if (focus != FIL_Data.focus.code) return false;
+    if( (FIL_Data.status != FILSTAT_KEEPING) && (FIL_Data.status != FILSTAT_TARGET)) return false;
     
-    // Se già c'è un comando di running in corso, effettua solo un update del target di corrente
-    // e del timeout
-    if((focus == FIL_Data.focus.code) && (FIL_Data.command == FILCMD_RUNNING)){
+    // Se già la corrente era in target, ne aggiorna solo il valore o il tmo
+    if(FIL_Data.command == FILCMD_TARGET){
         FIL_Data.sequence.target_current = target_current;
         FIL_Data.sequence.timeout_ms = timeout_ms;
         
@@ -227,28 +230,21 @@ ext bool FilamentSetCurrent(FILSEL_t focus, unsigned short target_current, unsig
             FilamentRMSCurrentSet(target_current);
         }else{
             FIL_Data.sequence.step = SEQ_WARMING;     
-            FilamentSetStatus(FILSTAT_WARMING);
+            FilamentSetStatus(FILSTAT_PROCESSING);
         }
         
         return true;
     }
     
-    // Inizia la sequenza di attivazione del keeping.
-    FIL_Data.command = FILCMD_RUNNING;
+    // Inizia la sequenza di attivazione del running.
+    FIL_Data.command = FILCMD_TARGET;
     FIL_Data.sequence.focus = focus;
     FIL_Data.sequence.delay = 0;
     FIL_Data.sequence.target_current = target_current;
     FIL_Data.sequence.timeout_ms = timeout_ms;
     
-    // Se il filamento era spento o non selzionato, parte da zero
-    if((FIL_Data.status == FILSTAT_OFF) || (FIL_Data.focus.code != focus)){
-        FIL_Data.sequence.step = SEQ_INIT;      
-        FilamentSetStatus(FILSTAT_INIT);
-        return true;
-    }
-    
     FIL_Data.sequence.step = SEQ_WARMING;       
-    FilamentSetStatus(FILSTAT_WARMING);
+    FilamentSetStatus(FILSTAT_PROCESSING);
     return true;
    
 }
@@ -260,7 +256,11 @@ bool FilamentInitializationSequence(bool start){
         if(FIL_Data.command != FILCMD_NONE) return false;
         
         initseq = 1;
+        FilamentStatusRegister.detection_procedure = 1;
+        encodeStatusRegister(&FilamentStatusRegister);
+        
         delay = 0;
+        
         // Reset di tutti i fault e dell'identificativo
         ((unsigned char*) &FIL_Data.focus.filas)[0] = 0;
         ((unsigned char*) &FIL_Data.focus.filal)[0] = 0;
@@ -321,6 +321,10 @@ bool FilamentInitializationSequence(bool start){
         case 9:
             FilamentOff();
             initseq=0;
+            
+            // Fine sequenza
+            FilamentStatusRegister.detection_procedure = 0;
+            encodeStatusRegister(&FilamentStatusRegister);
         break;
     }
     
@@ -350,10 +354,8 @@ void Filament15msCallback(void){
     FilamentInitializationSequence(false);
                 
     
-    
-    
     // Controlli in stato di KEEPING e RUNNING per i filamenti identificati
-    if((FIL_Data.status == FILSTAT_RUNNING) || (FIL_Data.status == FILSTAT_KEEPING)){
+    if((FIL_Data.status == FILSTAT_TARGET) || (FIL_Data.status == FILSTAT_KEEPING)){
 
         // Diagnostica sulla corrente massima sempre
         if(ADC_Data.rms_ifil > ABSOLUTE_RMS_CURRENT){
@@ -426,8 +428,7 @@ void Filament15msCallback(void){
             FIL_Data.sequence.step = SEQ_WARMING;
             break;
 
-        case SEQ_WARMING: // Inizio rampa perraggiungere il target di corrente richiesto
-            FilamentSetStatus(FILSTAT_WARMING);
+        case SEQ_WARMING: // Inizio rampa perraggiungere il target di corrente richiesto            
             FIL_Data.sequence.delay = 0; 
             FIL_Data.sequence.step++;                
             break;
@@ -463,7 +464,7 @@ void Filament15msCallback(void){
 
             // Se il comando era RUNNING allora va in running con timeout
             FIL_Data.sequence.step++;
-            FilamentSetStatus(FILSTAT_RUNNING);
+            FilamentSetStatus(FILSTAT_TARGET);
             FIL_Data.sequence.delay = 0; 
             break;
 

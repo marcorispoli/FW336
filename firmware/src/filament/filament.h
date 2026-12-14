@@ -51,15 +51,14 @@
 
 typedef enum filstat{
     FILSTAT_OFF = 0,		//!< The filament is off
-    FILSTAT_INIT,           //!< The filament is switching and selcting the focus 
-    FILSTAT_WARMING,		//!< The filament is warming up to a target or keeping current
-    FILSTAT_RUNNING,        //!< The filament is at the target current (with timeout))
-    FILSTAT_KEEPING         //!< The filament is in the keeping mode (take the filament warmer)
+    FILSTAT_PROCESSING,     //!< The filament is switching and selcting the focus 
+    FILSTAT_KEEPING,		//!< The filament is in keeping mode
+    FILSTAT_TARGET,         //!< The filament is at the target current (with timeout))    
 }FILSTAT_t;
 
 typedef enum filcmd{    
     FILCMD_NONE = 0,        //!< No pending command sequence
-    FILCMD_RUNNING,         //!< The filament is executing a Target Current sequence
+    FILCMD_TARGET,         //!< The filament is executing a Target Current sequence
     FILCMD_KEEPING,         //!< The filament is executing a KEEPING sequence            
             
 }FILCMD_t;

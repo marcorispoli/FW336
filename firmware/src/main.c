@@ -56,7 +56,7 @@ int main ( void )
     FilamentInit();
     
     ADCInit();
-    FilamentInitializationSequence(true);
+    //FilamentInitializationSequence(true);
     
     while( true )
     {

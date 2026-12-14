@@ -139,7 +139,12 @@ typedef enum{
         
         unsigned char status; 
         unsigned char focus_selection; 
-        unsigned char d2;  
+        
+        unsigned char target_activated:1;
+        unsigned char synch_mode:1;
+        unsigned char detection_procedure:1;
+        unsigned char d2:5;
+        
         unsigned char d3;     //!< Filament RMS Voltage, 0.1V unit
     }FILAMENT_STATUS_t;
     
