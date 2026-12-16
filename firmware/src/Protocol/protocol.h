@@ -137,13 +137,12 @@ typedef enum{
     typedef struct {
         const unsigned char idx; //!< Address constant 
         
-        unsigned char status; 
-        unsigned char focus_selection; 
+        unsigned char status;   //!< This is the current focus status
+        unsigned char focus;    //!< This is the current focus relè selected
         
-        unsigned char target_activated:1;
-        unsigned char synch_mode:1;
-        unsigned char detection_procedure:1;
-        unsigned char d2:5;
+        unsigned char synch_mode:1;//!< The synch mode activation flag        
+        unsigned char fault:1;//!< A fault condition is present       
+        unsigned char d2:6;
         
         unsigned char d3;     //!< Filament RMS Voltage, 0.1V unit
     }FILAMENT_STATUS_t;
@@ -261,10 +260,11 @@ typedef struct {
 /// This is the list of the implemented COMMANDS
 typedef enum{
    	ABORT_COMMAND = 0,			//!< Abort Command (mandatory as for device protocol)
-	FILAMENT_OFF,				//!< Switches Off he filament
-	ACTIVATE_KEEPING,			//!< Start the filament in keeping mode
-	ACTIVATE_RUNNING,			//!< Start the filament with a target current
-    FILAMENT_INITIALIZATION,	//!< Initialize the filament detection
+	CMD_FILAMENT_OFF,			//!< Switches Off he filament
+	CMD_FILAMENT_SELECT,		//!< Start the filament in keeping mode
+	CMD_FILAMENT_SET_TARGET,	//!< Start the filament with a target current
+    CMD_FILAMENT_DETECTION, 	//!< Initialize the filament detection
+    CMD_FILAMENT_SYNC,          //!< Set the Sync Mode active
 }PROTOCOL_COMMANDS_t;
 
 /// \ingroup CANPROT

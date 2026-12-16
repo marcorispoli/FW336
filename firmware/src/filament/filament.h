@@ -15,31 +15,7 @@
     #define ext_static extern
 #endif
 
-/*!
- * \defgroup GENERATOR_MODULE Generator Handling Module
- * \ingroup applicationModule
- * 
- * TBD
- * 
- * ## Dependencies
- * 
- * TBD
- * 
- * 
- * ## Module Description
- * 
- * TBD
- *  
- */
 
-
-/**
- * \addtogroup GENERATOR_MODULE
- * 
- * ## Application API
- * TBD
- * 
- */
 
 #define MAX_SELECTABLE_CURRENT_mA   5000 //!< Mas RMS selctable current
 #define DAC_REFERENCE               1165 //!< DAC value corresponding to 2.5A RMS
@@ -48,6 +24,7 @@
 #define INITIAL_WARMUP_CURRENT_ma   500  //!< The initial value of the ramp current if the filament is off
 #define CURRENT_RAMP                30   //!< 2000 mA in 1 second
 #define ABSOLUTE_RMS_CURRENT        5000 //!< This is the absolute maximum current allowable
+#define DETECTION_CURRENT           1000  //!< This is the current applied to the detecting filament
 
 typedef enum filstat{
     FILSTAT_OFF = 0,		//!< The filament is off
@@ -59,7 +36,8 @@ typedef enum filstat{
 typedef enum filcmd{    
     FILCMD_NONE = 0,        //!< No pending command sequence
     FILCMD_TARGET,         //!< The filament is executing a Target Current sequence
-    FILCMD_KEEPING,         //!< The filament is executing a KEEPING sequence            
+    FILCMD_KEEPING,         //!< The filament is executing a KEEPING sequence   
+    FILCMD_DETECTION,       //!< The filament is executing the detection procedure
             
 }FILCMD_t;
 
@@ -67,7 +45,8 @@ typedef enum filsel{
     FILSEL_AS=0, //!< Filament A Small selected
     FILSEL_AL, //!< Filament A Large selected       
     FILSEL_BS, //!< Filament B Small selected
-    FILSEL_BL  //!< Filament B Large selected       
+    FILSEL_BL,  //!< Filament B Large selected    
+    FILSEL_COUNT        
 }FILSEL_t;
 
 
@@ -99,18 +78,21 @@ typedef struct filseq{
     unsigned short timeout_ms;
 }FILSEQ_t;
 
-typedef struct gpio{
+typedef struct sync_struct{
     bool synch_mode;
     bool synch_out; //!< Target Current Activated
     bool synch_in;  //!< Request for target current activation
-}_GPIO_t;
+    unsigned short target_current_ma; //!< This is the target current requested by the synch mode
+    unsigned short target_tmo_ms; //!< This is the target timeout
+    bool target_command_executed;//!< This is tru if a synch has been execued
+}_SYNC_t;
 
 typedef struct filament_struct{
     FILSTAT_t status;
     FOCUS_t   focus;
     FILCMD_t  command;
     FILSEQ_t  sequence;
-    _GPIO_t   gpio;
+    _SYNC_t   sync;
     
     unsigned short rms_current; 
 }_FILAMENT_t;
@@ -131,9 +113,11 @@ ext void FilamentInit (void);
 ext void Filament15msCallback(void);
 
 ext bool FilamentSetTarget(unsigned short target_current, unsigned short timeout_ms);
-ext bool FilamentSetKeeping(FILSEL_t focus);
+ext bool FilamentSelect(FILSEL_t focus, bool warmup);
+ext bool FilamentSetDetection(void);
+ext bool FilamentSyncSetMode(bool stat, unsigned short ma, unsigned short ms);
 ext void FilamentOff(void);
-ext bool FilamentInitializationSequence(bool start);
+
 
 // End Module Definition
 #endif 

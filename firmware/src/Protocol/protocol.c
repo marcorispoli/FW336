@@ -29,8 +29,6 @@ void ApplicationProtocolInit ( void )
     // Initialize the Met Can Library
     MET_Can_Protocol_Init(MET_CAN_APP_DEVICE_ID, MET_CAN_STATUS_REGISTERS, MET_CAN_DATA_REGISTERS, MET_CAN_PARAM_REGISTERS, APPLICATION_MAJ_REV, APPLICATION_MIN_REV, APPLICATION_SUB_REV, ApplicationProtocolCommandHandler);
     
-  
-    
 }
   
 /**
@@ -46,59 +44,82 @@ void inline ApplicationProtocolLoop(void){
     
 }
 
+
+void _CMD_FILAMENT_OFF(void){
+    FilamentOff();
+    // Azzera il Sync Mode
+    FilamentSyncSetMode(false, 0, 0);    
+    MET_Can_Protocol_returnCommandExecuted(0,0);
+    return;
+}
+
+void _CMD_FILAMENT_SELECT(uint8_t d0,uint8_t d1){
+    FILSEL_t focus = (FILSEL_t) d0;
+    bool warmup = false;
+    if(d1) warmup = true;
+
+    // Azzera il Sync Mode
+    FilamentSyncSetMode(false, 0, 0);    
+
+    if(FilamentSelect(focus, warmup)) MET_Can_Protocol_returnCommandExecuted(0,0);
+    else MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_NOT_ENABLED);  
+    return;
+}
+
+void _CMD_FILAMENT_SET_TARGET(uint8_t d0,uint8_t d1, uint8_t d2,uint8_t d3 ){
+   
+   unsigned short ma = (unsigned short) d0 + 256 * (unsigned short) d1;
+   unsigned short tmo = (unsigned short) d2 + 256 * (unsigned short) d3;
+   
+   // Azzera il Sync Mode
+   FilamentSyncSetMode(false, 0, 0);         
+   if(FilamentSetTarget(ma, tmo)) MET_Can_Protocol_returnCommandExecuted(0,0);
+   else MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_NOT_ENABLED);       
+   
+   return;
+}
+
+void _CMD_FILAMENT_DETECTION(void){
+    
+    // Azzera il Sync Mode
+    FilamentSyncSetMode(false, 0, 0);        
+   
+    if(FilamentSetDetection()) MET_Can_Protocol_returnCommandExecuted(0,0);
+    else MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_NOT_ENABLED);        
+    return;
+}
+
+void _CMD_FILAMENT_SYNC(uint8_t d0,uint8_t d1, uint8_t d2,uint8_t d3 ){
+   
+   unsigned short ma = (unsigned short) d0 + 256 * (unsigned short) d1;
+   unsigned short tmo = (unsigned short) d2 + 256 * (unsigned short) d3;
+            
+   if(FilamentSyncSetMode(true, ma, tmo)) MET_Can_Protocol_returnCommandExecuted(0,0);
+   else MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_NOT_ENABLED);       
+   
+   return;
+}
+
 /**
  * This is the Command Handler implementation
  *  
  */
 void ApplicationProtocolCommandHandler(uint8_t cmd, uint8_t d0,uint8_t d1,uint8_t d2,uint8_t d3 ){
-    unsigned short tmo,ma;
-    
-    
     switch(cmd){
-        case MET_COMMAND_ABORT:  // This is the Library mandatory 
-            FilamentOff();
-            MET_Can_Protocol_returnCommandAborted();
-            break;
-            
-        case FILAMENT_OFF:
-            FilamentOff();
-            MET_Can_Protocol_returnCommandExecuted(0,0);
-            break;
-            
-        case ACTIVATE_KEEPING:
-            if(FilamentSetKeeping(d0)) MET_Can_Protocol_returnCommandExecuted(0,0);
-            else MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_NOT_ENABLED);            
-            break;
-       
-        case ACTIVATE_RUNNING:
-            // Assegnazione dei parametri di controllo
-            ma = (unsigned short) d2 + 256 * (unsigned short) d3;
-            tmo = (unsigned short) d1 * 1000;
-            
-            if(FilamentSetTarget(ma, tmo)) MET_Can_Protocol_returnCommandExecuted(0,0);
-            else MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_NOT_ENABLED);            
-            break;
-
-        case FILAMENT_INITIALIZATION:
-           
-            if(FilamentInitializationSequence(true)) MET_Can_Protocol_returnCommandExecuted(0,0);
-            else MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_NOT_ENABLED);            
-            break;
-            
-            
-        default:
-            MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_NOT_AVAILABLE);
+        case MET_COMMAND_ABORT: 
+            _CMD_FILAMENT_OFF(); 
+            MET_Can_Protocol_returnCommandAborted(); 
+        break;
+        case CMD_FILAMENT_OFF: _CMD_FILAMENT_OFF(); break;            
+        case CMD_FILAMENT_SELECT:_CMD_FILAMENT_SELECT(d0,d1); break;
+        case CMD_FILAMENT_SET_TARGET: _CMD_FILAMENT_SET_TARGET(d0,d1,d2,d3); break;
+        case CMD_FILAMENT_DETECTION:_CMD_FILAMENT_DETECTION(); break;     
+        case CMD_FILAMENT_SYNC:_CMD_FILAMENT_SYNC(d0,d1,d2,d3); break;
+        default:MET_Can_Protocol_returnCommandError(MET_CAN_COMMAND_NOT_AVAILABLE);
     }
-    
     return;
 }
-        
-/*
- 	ABORT_COMMAND = 0,			//!< Abort Command (mandatory as for device protocol)
-	FILAMENT_OFF,				//!< Switches Off he filament
-	ACTIVATE_KEEPING,			//!< Start the filament in keeping mode
-	ACTIVATE_RUNNING,			//!< Start the filament with a target current
- */
+
 /**
  * This function assign a status register data to the STATUS REGISTERS of the CAN BUS
  * 
