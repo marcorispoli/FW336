@@ -54,7 +54,7 @@ void _CMD_FILAMENT_OFF(void){
 }
 
 void _CMD_FILAMENT_SELECT(uint8_t d0,uint8_t d1){
-    FILSEL_t focus = (FILSEL_t) d0;
+    FILCODE_t focus = (FILCODE_t) d0;
     bool warmup = false;
     if(d1) warmup = true;
 

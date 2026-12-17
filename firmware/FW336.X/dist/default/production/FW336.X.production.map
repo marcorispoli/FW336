@@ -37,107 +37,107 @@ section                    address  length [bytes]      (dec)  Description
 .vectors                         0          0x260         608   
 .text                        0x260           0x20          32  App's exec code 
 .text.MET_Can_Protocol_      0x280          0x3f8        1016   
-.text.Filament15msCallb      0x678          0x36c         876   
-.text.CAN0_InterruptHan      0x9e4          0x188         392   
-.text.SERCOM4_SPI_Write      0xb6c          0x178         376   
-.text.CLOCK_Initialize       0xce4          0x150         336   
-.text.MET_Can_Protocol_      0xe34          0x140         320   
-.text.__aeabi_dmul           0xf74          0x130         304   
-.dinit                      0x10a4          0x130         304   
-.text.PORT_Initialize       0x11d4          0x114         276   
-.text.FilamentActivatio     0x12e8          0x108         264   
-.text.CAN0_MessageTrans     0x13f0           0xb8         184   
-.text.FilamentSetFocus      0x14a8           0x94         148   
-.text.CAN0_MessageRAMCo     0x153c           0x90         144   
-.text.Reset_Handler         0x15cc           0x90         144   
-.text.main                  0x165c           0x90         144   
-.text.CAN0_Initialize       0x16ec           0x80         128   
-.text.FilamentSetTarget     0x176c           0x7c         124   
-.text.FilamentInit          0x17e8           0x70         112   
-.text.ADC0_Initialize       0x1858           0x68         104   
-.text.ADC1_Initialize       0x18c0           0x68         104   
-.text.FilamentSelect        0x1928           0x68         104   
-.text.ADC1_IFIL_Callbac     0x1990           0x64         100   
-.text.__dummy_decompres     0x19f4            0x4           4   
-.text.ADC1_VFIL_Callbac     0x19f8           0x64         100   
-.text.__libc_start_init     0x1a5c           0x5c          92   
-.text.MET_Can_AppRestar     0x1ab8           0x58          88   
-.text.NVIC_Initialize       0x1b10           0x54          84   
-.text.FilamentSetDetect     0x1b64           0x54          84   
-.text.ApplicationProtoc     0x1bb8           0x50          80   
-.text.FilamentRMSCurren     0x1c08           0x4c          76   
-.text.rtcEventHandler       0x1c54           0x48          72   
-.text.CAN0_MessageRecei     0x1c9c           0x44          68   
-.text.RTC_Initialize        0x1ce0           0x44          68   
-.text                       0x1d24           0x40          64  App's exec code 
-.text.MET_Can_Protocol_     0x1d64           0x3c          60   
-.text.CAN0_ErrorGet         0x1da0           0x3a          58   
-.text.ADC15msCallback       0x1dda            0x2           2   
-.text.MET_Can_Protocol_     0x1ddc           0x38          56   
-.text.EIC_Initialize        0x1e14           0x38          56   
-.text.FilamentSyncSetMo     0x1e4c           0x38          56   
-.text.FilamentCalibrate     0x1e84           0x38          56   
-.text.__aeabi_dcmpgt        0x1ebc           0x38          56   
-.text.__aeabi_dcmplt        0x1ef4           0x38          56   
-.text._CMD_FILAMENT_SET     0x1f2c           0x34          52   
-.text.FilamentOff           0x1f60           0x34          52   
-.text.__pic32c_data_ini     0x1f94           0x34          52   
-.text.__aeabi_f2d           0x1fc8           0x34          52   
-.text._CMD_FILAMENT_SEL     0x1ffc           0x30          48   
-.text.SYS_Initialize        0x202c           0x30          48   
-.text.encodeStatusRegis     0x205c           0x2e          46   
-.text.EVSYS_Initialize      0x208a            0x2           2   
-.text.ADC0_RESRDY_Inter     0x208c           0x2c          44   
-.text.ADC1_RESRDY_Inter     0x20b8           0x2c          44   
-.text.SERCOM4_SPI_Initi     0x20e4           0x2c          44   
-.text.ApplicationProtoc     0x2110           0x28          40   
-.text._CMD_FILAMENT_SYN     0x2138           0x28          40   
-.text.RTC_InterruptHand     0x2160           0x28          40   
-.text.SyncGetInput          0x2188           0x28          40   
-.text.ADCInit               0x21b0           0x24          36   
-.text._CMD_FILAMENT_DET     0x21d4           0x24          36   
-.text.ADC1_ChannelSelec     0x21f8           0x24          36   
-.text.__aeabi_d2uiz         0x221c           0x24          36   
-.text.__aeabi_i2d           0x2240           0x22          34   
-.text.Dummy_Handler         0x2262            0x2           2   
-.text.MET_Can_Protocol_     0x2264           0x20          32   
-.text.__dinit_copy          0x2284           0x1e          30   
-.text.NonMaskableInt_Ha     0x22a2            0x2           2   
-.text.CAN0_RxCallbackRe     0x22a4           0x1c          28   
-.text.RTC_Timer32Start      0x22c0           0x1c          28   
-.text.FilamentSetStatus     0x22dc           0x1c          28   
-.text._CMD_FILAMENT_OFF     0x22f8           0x1a          26   
-.text.HardFault_Handler     0x2312            0x2           2   
-.text.ADC1_Enable           0x2314           0x18          24   
-.text.ADC1_ConversionSt     0x232c           0x18          24   
-.text.WDT_Clear             0x2344           0x18          24   
-.text.memcpy                0x235c           0x18          24   
-.text.MET_Can_Protocol_     0x2374           0x14          20   
-.rodata                     0x2388           0x14          20  Read-only const 
-.text.memset                0x239c           0x14          20   
-.text.__dinit_clear         0x23b0           0x12          18   
-.text.DebugMonitor_Hand     0x23c2            0x2           2   
-.text.MET_Can_Protocol_     0x23c4           0x10          16   
-.text.MET_Can_Protocol_     0x23d4           0x10          16   
-.text.ADC1_ConversionRe     0x23e4           0x10          16   
-.text.CAN0_TxCallbackRe     0x23f4           0x10          16   
-.rodata                     0x2404           0x10          16  Read-only const 
-.text.NVMCTRL_Initializ     0x2414           0x10          16   
-.text.NVMCTRL_SmartEEPR     0x2424           0x10          16   
-.text.ADC1_CallbackRegi     0x2434            0xc          12   
-.text.RTC_Timer32Callba     0x2440            0xc          12   
-.text.SERCOM4_SPI_Write     0x244c            0xc          12   
-.text.ApplicationProtoc     0x2458            0x8           8   
-.rodata.can0StdFilter       0x2460            0x8           8   
-.text.MemoryManagement_     0x2468            0x2           2   
-.text.BusFault_Handler      0x246a            0x2           2   
-.text.UsageFault_Handle     0x246c            0x2           2   
-.text.Dummy_App_Func        0x246e            0x2           2   
-.text.__dummy_init_tls      0x2470            0x2           2   
-.text.__dummy               0x2472            0x2           2   
-      Total ROM used  :      0x2474        9332  0.9% of 0xfe000
+.text.Filament15msCallb      0x678          0x3e4         996   
+.text.__dummy_decompres      0xa5c            0x4           4   
+.text.ADC1_VFIL_Callbac      0xa60          0x3d0         976   
+.text.CAN0_InterruptHan      0xe30          0x188         392   
+.text.SERCOM4_SPI_Write      0xfb8          0x178         376   
+.text.CLOCK_Initialize      0x1130          0x150         336   
+.dinit                      0x1280          0x150         336   
+.text.MET_Can_Protocol_     0x13d0          0x140         320   
+.text.__aeabi_dmul          0x1510          0x130         304   
+.text.FilamentActivatio     0x1640          0x11c         284   
+.text.PORT_Initialize       0x175c          0x114         276   
+.text.CAN0_MessageTrans     0x1870           0xb8         184   
+.text.CAN0_MessageRAMCo     0x1928           0x90         144   
+.text.Reset_Handler         0x19b8           0x90         144   
+.text.FilamentInit          0x1a48           0x90         144   
+.text.main                  0x1ad8           0x90         144   
+.text.ADC1_IFIL_Callbac     0x1b68           0x8c         140   
+.text.CAN0_Initialize       0x1bf4           0x80         128   
+.text.FilamentSetFocus      0x1c74           0x70         112   
+.text.FilamentSelect        0x1ce4           0x70         112   
+.text.ADC0_Initialize       0x1d54           0x68         104   
+.text.ADC1_Initialize       0x1dbc           0x68         104   
+.text.FilamentSetDetect     0x1e24           0x5c          92   
+.text.__libc_start_init     0x1e80           0x5c          92   
+.text.MET_Can_AppRestar     0x1edc           0x58          88   
+.text.NVIC_Initialize       0x1f34           0x54          84   
+.text.FilamentSetTarget     0x1f88           0x54          84   
+.text.ApplicationProtoc     0x1fdc           0x50          80   
+.text.FilamentCurrentSe     0x202c           0x50          80   
+.text.rtcEventHandler       0x207c           0x48          72   
+.text.CAN0_MessageRecei     0x20c4           0x44          68   
+.text.RTC_Initialize        0x2108           0x44          68   
+.text                       0x214c           0x40          64  App's exec code 
+.text.FilamentCalibrate     0x218c           0x40          64   
+.text.MET_Can_Protocol_     0x21cc           0x3c          60   
+.text.CAN0_ErrorGet         0x2208           0x3a          58   
+.text.ADC15msCallback       0x2242            0x2           2   
+.text.MET_Can_Protocol_     0x2244           0x38          56   
+.text.EIC_Initialize        0x227c           0x38          56   
+.text.FilamentSyncSetMo     0x22b4           0x38          56   
+.text.__aeabi_dcmpgt        0x22ec           0x38          56   
+.text.__aeabi_dcmplt        0x2324           0x38          56   
+.text._CMD_FILAMENT_SET     0x235c           0x34          52   
+.text.FilamentOff           0x2390           0x34          52   
+.text.__pic32c_data_ini     0x23c4           0x34          52   
+.text.__aeabi_f2d           0x23f8           0x34          52   
+.text._CMD_FILAMENT_SEL     0x242c           0x30          48   
+.text.SYS_Initialize        0x245c           0x30          48   
+.text.encodeStatusRegis     0x248c           0x2e          46   
+.text.EVSYS_Initialize      0x24ba            0x2           2   
+.text.ADC0_RESRDY_Inter     0x24bc           0x2c          44   
+.text.ADC1_RESRDY_Inter     0x24e8           0x2c          44   
+.text.SERCOM4_SPI_Initi     0x2514           0x2c          44   
+.text.ApplicationProtoc     0x2540           0x28          40   
+.text._CMD_FILAMENT_SYN     0x2568           0x28          40   
+.text.RTC_InterruptHand     0x2590           0x28          40   
+.text.SyncGetInput          0x25b8           0x28          40   
+.text.ADCInit               0x25e0           0x24          36   
+.text._CMD_FILAMENT_DET     0x2604           0x24          36   
+.text.ADC1_ChannelSelec     0x2628           0x24          36   
+.text.__aeabi_d2uiz         0x264c           0x24          36   
+.text.__aeabi_i2d           0x2670           0x22          34   
+.text.Dummy_Handler         0x2692            0x2           2   
+.text.MET_Can_Protocol_     0x2694           0x20          32   
+.text.__dinit_copy          0x26b4           0x1e          30   
+.text.NonMaskableInt_Ha     0x26d2            0x2           2   
+.text.CAN0_RxCallbackRe     0x26d4           0x1c          28   
+.text.RTC_Timer32Start      0x26f0           0x1c          28   
+.text.FilamentSetStatus     0x270c           0x1c          28   
+.text._CMD_FILAMENT_OFF     0x2728           0x1a          26   
+.text.HardFault_Handler     0x2742            0x2           2   
+.text.ADC1_Enable           0x2744           0x18          24   
+.text.ADC1_ConversionSt     0x275c           0x18          24   
+.text.WDT_Clear             0x2774           0x18          24   
+.text.memcpy                0x278c           0x18          24   
+.text.MET_Can_Protocol_     0x27a4           0x14          20   
+.rodata                     0x27b8           0x14          20  Read-only const 
+.text.memset                0x27cc           0x14          20   
+.text.__dinit_clear         0x27e0           0x12          18   
+.text.DebugMonitor_Hand     0x27f2            0x2           2   
+.text.MET_Can_Protocol_     0x27f4           0x10          16   
+.text.MET_Can_Protocol_     0x2804           0x10          16   
+.text.ADC1_ConversionRe     0x2814           0x10          16   
+.text.CAN0_TxCallbackRe     0x2824           0x10          16   
+.rodata                     0x2834           0x10          16  Read-only const 
+.text.NVMCTRL_Initializ     0x2844           0x10          16   
+.text.NVMCTRL_SmartEEPR     0x2854           0x10          16   
+.text.ADC1_CallbackRegi     0x2864            0xc          12   
+.text.RTC_Timer32Callba     0x2870            0xc          12   
+.text.SERCOM4_SPI_Write     0x287c            0xc          12   
+.text.ApplicationProtoc     0x2888            0x8           8   
+.rodata.can0StdFilter       0x2890            0x8           8   
+.text.MemoryManagement_     0x2898            0x2           2   
+.text.BusFault_Handler      0x289a            0x2           2   
+.text.UsageFault_Handle     0x289c            0x2           2   
+.text.Dummy_App_Func        0x289e            0x2           2   
+.text.__dummy_init_tls      0x28a0            0x2           2   
+.text.__dummy               0x28a2            0x2           2   
+      Total ROM used  :      0x28a4       10404  1.0% of 0xfe000
         --------------------------------------------------------------------------
-         Total Program Memory used  :      0x2474        9332  0.9% of 0xfe000
+         Total Program Memory used  :      0x28a4       10404  1.0% of 0xfe000
         --------------------------------------------------------------------------
 
 
@@ -149,31 +149,32 @@ section                    address  length [bytes]      (dec)  Description
 .bss.Can0MessageRAM     0x200009e0           0x30          48   
 .bss.can0Obj            0x20000a10           0x28          40   
 .bss.can0RxMsg          0x20000a38           0x28          40   
-.bss.FIL_Data           0x20000a60           0x28          40   
+.bss.FIL_Data           0x20000a60           0x26          38   
+.bss.lastSequence.0     0x20000a86            0x1           1   
+.bss.rxBootloaderErrorT 0x20000a87            0x1           1   
 .bss.MET_Can_Protocol_R 0x20000a88           0x20          32   
 .bss.can0CallbackObj    0x20000aa8           0x20          32   
 .bss                    0x20000ac8           0x1c          28  Uninitialized data 
 .bss.rtcObj             0x20000ae4            0xc          12   
 .bss.ADC0_CallbackObjec 0x20000af0            0x8           8   
 .bss.ADC1_CallbackObjec 0x20000af8            0x8           8   
-.bss.FilamentStatusRegi 0x20000b00            0x5           5   
-.bss.lastSequence.0     0x20000b05            0x1           1   
-.bss.rxBootloaderErrorT 0x20000b06            0x1           1   
-.bss.rxBootloaderRecept 0x20000b07            0x1           1   
-.bss.ADC_Data           0x20000b08            0x4           4   
-.bss                    0x20000b0c            0x4           4  Uninitialized data 
+.bss.ADC_Data           0x20000b00            0x6           6   
+.bss.rxBootloaderRecept 0x20000b06            0x1           1   
+.bss.rxErrorTrigger     0x20000b07            0x1           1   
+.bss.FilamentStatusRegi 0x20000b08            0x5           5   
+.bss.rxReceptionTrigger 0x20000b0d            0x1           1   
+.bss.msgFrameAttr0      0x20000b0e            0x1           1   
+.bss.messageMarker.0    0x20000b0f            0x1           1   
 .bss                    0x20000b10            0x4           4  Uninitialized data 
-.bss.rxErrorTrigger     0x20000b14            0x1           1   
-.bss.rxReceptionTrigger 0x20000b15            0x1           1   
-.bss.msgFrameAttr0      0x20000b16            0x1           1   
-.bss.messageMarker.0    0x20000b17            0x1           1   
-.bss.trigger_time       0x20000b18            0x1           1   
+.bss                    0x20000b14            0x4           4  Uninitialized data 
+.bss.calibrated.0       0x20000b18            0x1           1   
+.bss.trigger_time       0x20000b19            0x1           1   
 .data.FilamentDgnRegist 0x20000b1c            0x5           5   
 .data.FilamentMonitorRe 0x20000b24            0x5           5   
 .data.SmartEEPROM32     0x20000b2c            0x4           4   
-         Total RAM used  :       0xb17        2839  1.1% of 0x3fff0
+         Total RAM used  :       0xb18        2840  1.1% of 0x3fff0
         --------------------------------------------------------------------------
-            Total Data Memory used  :       0xb17        2839  1.1% of 0x3fff0
+            Total Data Memory used  :       0xb18        2840  1.1% of 0x3fff0
         --------------------------------------------------------------------------
 
 
@@ -190,17 +191,17 @@ Microchip PIC32 Memory-Usage Report By Module
         text        data         bss         dec         hex    basename                     filename
 --------------------------------------------------------------------------------
         1624           4        2518        4146        1032    MET_can_protocol.o       build/default/production/_ext/1894469536/MET_can_protocol.o
-        2020           0          40        2060         80c    filament.o               build/default/production/_ext/856877424/filament.o
+        2144           0          39        2183         887    filament.o               build/default/production/_ext/856877424/filament.o
+        1154           0           6        1160         488    adc.o                    build/default/production/_ext/659850406/adc.o
         1042           0         113        1155         483    plib_can0.o              build/default/production/_ext/60165182/plib_can0.o
          610           0           0         610         262    interrupts.o             build/default/production/_ext/1171490990/interrupts.o
          432           0           0         432         1b0    plib_sercom4_spi_master.obuild/default/production/_ext/17022449/plib_sercom4_spi_master.o
          376          10           5         391         187    protocol.o               build/default/production/_ext/1042908558/protocol.o
          336           0           0         336         150    plib_clock.o             build/default/production/_ext/1984496892/plib_clock.o
+         336           0           0         336         150    data_init                data_init
          304           0           0         304         130    __aeabi_dmul.o           libm-fast-emfloat.a
-         304           0           0         304         130    data_init                data_init
          276           0           0         276         114    plib_port.o              build/default/production/_ext/1865521619/plib_port.o
          260           0           8         268         10c    plib_adc1.o              build/default/production/_ext/60163342/plib_adc1.o
-         238           0           4         242          f2    adc.o                    build/default/production/_ext/659850406/adc.o
          216           0           1         217          d9    main.o                   build/default/production/_ext/1360937237/main.o
          148           0          12         160          a0    plib_rtc_timer.o         build/default/production/_ext/60180175/plib_rtc_timer.o
          148           0           8         156          9c    plib_adc0.o              build/default/production/_ext/60163342/plib_adc0.o
@@ -229,7 +230,7 @@ Microchip PIC32 Memory-Usage Report By Module
            0           0           4           4           4    __environ.o              libc-musl.a
            2           0           0           2           2    plib_evsys.o             build/default/production/_ext/1986646378/plib_evsys.o
 --------------------------------------------------------------------------------
-        9336          22        2825       12183        2f97    dist/default/production/FW336.X.production.elf
+       10408          22        2826       13256        33c8    dist/default/production/FW336.X.production.elf
 
 
 Discarded input sections
@@ -962,38 +963,38 @@ LOAD data_init
  .comment       0x00000035       0x36 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
  .comment       0x00000035       0x36 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
-.debug_info     0x00000000     0xb76c
- .debug_info    0x00000000      0x562 build/default/production/_ext/659850406/adc.o
- .debug_info    0x00000562      0xd91 build/default/production/_ext/1042908558/protocol.o
- .debug_info    0x000012f3     0x150b build/default/production/_ext/1894469536/MET_can_protocol.o
- .debug_info    0x000027fe      0x727 build/default/production/_ext/60163342/plib_adc0.o
- .debug_info    0x00002f25      0x727 build/default/production/_ext/60163342/plib_adc1.o
- .debug_info    0x0000364c     0x11ad build/default/production/_ext/60165182/plib_can0.o
- .debug_info    0x000047f9      0x658 build/default/production/_ext/1984496892/plib_clock.o
- .debug_info    0x00004e51      0x201 build/default/production/_ext/60167341/plib_eic.o
- .debug_info    0x00005052       0x9b build/default/production/_ext/1986646378/plib_evsys.o
- .debug_info    0x000050ed      0xb12 build/default/production/_ext/1865468468/plib_nvic.o
- .debug_info    0x00005bff      0x763 build/default/production/_ext/1593096446/plib_nvmctrl.o
- .debug_info    0x00006362      0x6e0 build/default/production/_ext/1865521619/plib_port.o
- .debug_info    0x00006a42      0xa9d build/default/production/_ext/60180175/plib_rtc_timer.o
- .debug_info    0x000074df      0xd74 build/default/production/_ext/17022449/plib_sercom4_spi_master.o
- .debug_info    0x00008253      0x1d5 build/default/production/_ext/60184501/plib_wdt.o
- .debug_info    0x00008428      0x197 build/default/production/_ext/1171490990/initialization.o
- .debug_info    0x000085bf      0xac0 build/default/production/_ext/1171490990/interrupts.o
- .debug_info    0x0000907f      0x116 build/default/production/_ext/1171490990/exceptions.o
- .debug_info    0x00009195      0x598 build/default/production/_ext/1171490990/startup_xc32.o
- .debug_info    0x0000972d      0xfde build/default/production/_ext/856877424/filament.o
- .debug_info    0x0000a70b      0x450 build/default/production/_ext/1360937237/main.o
- .debug_info    0x0000ab5b      0x212 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
- .debug_info    0x0000ad6d       0xff D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
- .debug_info    0x0000ae6c       0xc2 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
- .debug_info    0x0000af2e      0x2fb D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
- .debug_info    0x0000b229      0x276 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(libc.o)
- .debug_info    0x0000b49f       0x97 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
- .debug_info    0x0000b536      0x110 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
- .debug_info    0x0000b646      0x126 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
+.debug_info     0x00000000     0xb88b
+ .debug_info    0x00000000      0x583 build/default/production/_ext/659850406/adc.o
+ .debug_info    0x00000583      0xd8b build/default/production/_ext/1042908558/protocol.o
+ .debug_info    0x0000130e     0x150b build/default/production/_ext/1894469536/MET_can_protocol.o
+ .debug_info    0x00002819      0x727 build/default/production/_ext/60163342/plib_adc0.o
+ .debug_info    0x00002f40      0x727 build/default/production/_ext/60163342/plib_adc1.o
+ .debug_info    0x00003667     0x11ad build/default/production/_ext/60165182/plib_can0.o
+ .debug_info    0x00004814      0x658 build/default/production/_ext/1984496892/plib_clock.o
+ .debug_info    0x00004e6c      0x201 build/default/production/_ext/60167341/plib_eic.o
+ .debug_info    0x0000506d       0x9b build/default/production/_ext/1986646378/plib_evsys.o
+ .debug_info    0x00005108      0xb12 build/default/production/_ext/1865468468/plib_nvic.o
+ .debug_info    0x00005c1a      0x763 build/default/production/_ext/1593096446/plib_nvmctrl.o
+ .debug_info    0x0000637d      0x6e0 build/default/production/_ext/1865521619/plib_port.o
+ .debug_info    0x00006a5d      0xa9d build/default/production/_ext/60180175/plib_rtc_timer.o
+ .debug_info    0x000074fa      0xd74 build/default/production/_ext/17022449/plib_sercom4_spi_master.o
+ .debug_info    0x0000826e      0x1d5 build/default/production/_ext/60184501/plib_wdt.o
+ .debug_info    0x00008443      0x197 build/default/production/_ext/1171490990/initialization.o
+ .debug_info    0x000085da      0xac0 build/default/production/_ext/1171490990/interrupts.o
+ .debug_info    0x0000909a      0x116 build/default/production/_ext/1171490990/exceptions.o
+ .debug_info    0x000091b0      0x598 build/default/production/_ext/1171490990/startup_xc32.o
+ .debug_info    0x00009748     0x10e2 build/default/production/_ext/856877424/filament.o
+ .debug_info    0x0000a82a      0x450 build/default/production/_ext/1360937237/main.o
+ .debug_info    0x0000ac7a      0x212 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+ .debug_info    0x0000ae8c       0xff D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
+ .debug_info    0x0000af8b       0xc2 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
+ .debug_info    0x0000b04d      0x2fb D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
+ .debug_info    0x0000b348      0x276 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(libc.o)
+ .debug_info    0x0000b5be       0x97 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
+ .debug_info    0x0000b655      0x110 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
+ .debug_info    0x0000b765      0x126 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
-.debug_abbrev   0x00000000     0x2b5e
+.debug_abbrev   0x00000000     0x2b90
  .debug_abbrev  0x00000000      0x1ff build/default/production/_ext/659850406/adc.o
  .debug_abbrev  0x000001ff      0x289 build/default/production/_ext/1042908558/protocol.o
  .debug_abbrev  0x00000488      0x48e build/default/production/_ext/1894469536/MET_can_protocol.o
@@ -1013,39 +1014,39 @@ LOAD data_init
  .debug_abbrev  0x00001c75       0xd3 build/default/production/_ext/1171490990/interrupts.o
  .debug_abbrev  0x00001d48       0x49 build/default/production/_ext/1171490990/exceptions.o
  .debug_abbrev  0x00001d91      0x209 build/default/production/_ext/1171490990/startup_xc32.o
- .debug_abbrev  0x00001f9a      0x3c3 build/default/production/_ext/856877424/filament.o
- .debug_abbrev  0x0000235d      0x18a build/default/production/_ext/1360937237/main.o
- .debug_abbrev  0x000024e7      0x156 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
- .debug_abbrev  0x0000263d       0xaa D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
- .debug_abbrev  0x000026e7       0xa2 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
- .debug_abbrev  0x00002789      0x133 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
- .debug_abbrev  0x000028bc       0xd4 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(libc.o)
- .debug_abbrev  0x00002990       0x62 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
- .debug_abbrev  0x000029f2       0xa2 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
- .debug_abbrev  0x00002a94       0xca D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
+ .debug_abbrev  0x00001f9a      0x3f5 build/default/production/_ext/856877424/filament.o
+ .debug_abbrev  0x0000238f      0x18a build/default/production/_ext/1360937237/main.o
+ .debug_abbrev  0x00002519      0x156 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+ .debug_abbrev  0x0000266f       0xaa D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
+ .debug_abbrev  0x00002719       0xa2 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
+ .debug_abbrev  0x000027bb      0x133 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
+ .debug_abbrev  0x000028ee       0xd4 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(libc.o)
+ .debug_abbrev  0x000029c2       0x62 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
+ .debug_abbrev  0x00002a24       0xa2 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
+ .debug_abbrev  0x00002ac6       0xca D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
-.debug_loc      0x00000000     0x3c77
- .debug_loc     0x00000000      0x138 build/default/production/_ext/659850406/adc.o
- .debug_loc     0x00000138      0x723 build/default/production/_ext/1042908558/protocol.o
- .debug_loc     0x0000085b      0xba2 build/default/production/_ext/1894469536/MET_can_protocol.o
- .debug_loc     0x000013fd      0x13a build/default/production/_ext/60163342/plib_adc0.o
- .debug_loc     0x00001537      0x13a build/default/production/_ext/60163342/plib_adc1.o
- .debug_loc     0x00001671      0xa1a build/default/production/_ext/60165182/plib_can0.o
- .debug_loc     0x0000208b      0x181 build/default/production/_ext/1865468468/plib_nvic.o
- .debug_loc     0x0000220c      0x501 build/default/production/_ext/1593096446/plib_nvmctrl.o
- .debug_loc     0x0000270d      0x210 build/default/production/_ext/1865521619/plib_port.o
- .debug_loc     0x0000291d       0xd4 build/default/production/_ext/60180175/plib_rtc_timer.o
- .debug_loc     0x000029f1      0x5a7 build/default/production/_ext/17022449/plib_sercom4_spi_master.o
- .debug_loc     0x00002f98       0x4b build/default/production/_ext/1171490990/initialization.o
- .debug_loc     0x00002fe3       0x60 build/default/production/_ext/1171490990/startup_xc32.o
- .debug_loc     0x00003043      0x77b build/default/production/_ext/856877424/filament.o
- .debug_loc     0x000037be       0x20 build/default/production/_ext/1360937237/main.o
- .debug_loc     0x000037de      0x113 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
- .debug_loc     0x000038f1      0x10b D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
- .debug_loc     0x000039fc       0xa5 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
- .debug_loc     0x00003aa1       0x51 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
- .debug_loc     0x00003af2       0x94 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
- .debug_loc     0x00003b86       0xf1 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
+.debug_loc      0x00000000     0x4022
+ .debug_loc     0x00000000      0x43b build/default/production/_ext/659850406/adc.o
+ .debug_loc     0x0000043b      0x723 build/default/production/_ext/1042908558/protocol.o
+ .debug_loc     0x00000b5e      0xba2 build/default/production/_ext/1894469536/MET_can_protocol.o
+ .debug_loc     0x00001700      0x13a build/default/production/_ext/60163342/plib_adc0.o
+ .debug_loc     0x0000183a      0x13a build/default/production/_ext/60163342/plib_adc1.o
+ .debug_loc     0x00001974      0xa1a build/default/production/_ext/60165182/plib_can0.o
+ .debug_loc     0x0000238e      0x181 build/default/production/_ext/1865468468/plib_nvic.o
+ .debug_loc     0x0000250f      0x501 build/default/production/_ext/1593096446/plib_nvmctrl.o
+ .debug_loc     0x00002a10      0x210 build/default/production/_ext/1865521619/plib_port.o
+ .debug_loc     0x00002c20       0xd4 build/default/production/_ext/60180175/plib_rtc_timer.o
+ .debug_loc     0x00002cf4      0x5a7 build/default/production/_ext/17022449/plib_sercom4_spi_master.o
+ .debug_loc     0x0000329b       0x4b build/default/production/_ext/1171490990/initialization.o
+ .debug_loc     0x000032e6       0x60 build/default/production/_ext/1171490990/startup_xc32.o
+ .debug_loc     0x00003346      0x823 build/default/production/_ext/856877424/filament.o
+ .debug_loc     0x00003b69       0x20 build/default/production/_ext/1360937237/main.o
+ .debug_loc     0x00003b89      0x113 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+ .debug_loc     0x00003c9c      0x10b D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
+ .debug_loc     0x00003da7       0xa5 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
+ .debug_loc     0x00003e4c       0x51 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
+ .debug_loc     0x00003e9d       0x94 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
+ .debug_loc     0x00003f31       0xf1 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
 .debug_aranges  0x00000000      0x860
  .debug_aranges
@@ -1136,97 +1137,97 @@ LOAD data_init
  .debug_ranges  0x000006d0       0x10 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
  .debug_ranges  0x000006e0       0x10 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
-.debug_line     0x00000000     0x610e
- .debug_line    0x00000000      0x1c9 build/default/production/_ext/659850406/adc.o
- .debug_line    0x000001c9      0x3b6 build/default/production/_ext/1042908558/protocol.o
- .debug_line    0x0000057f      0xebb build/default/production/_ext/1894469536/MET_can_protocol.o
- .debug_line    0x0000143a      0x407 build/default/production/_ext/60163342/plib_adc0.o
- .debug_line    0x00001841      0x407 build/default/production/_ext/60163342/plib_adc1.o
- .debug_line    0x00001c48      0x8f3 build/default/production/_ext/60165182/plib_can0.o
- .debug_line    0x0000253b      0x415 build/default/production/_ext/1984496892/plib_clock.o
- .debug_line    0x00002950      0x141 build/default/production/_ext/60167341/plib_eic.o
- .debug_line    0x00002a91       0x66 build/default/production/_ext/1986646378/plib_evsys.o
- .debug_line    0x00002af7      0x366 build/default/production/_ext/1865468468/plib_nvic.o
- .debug_line    0x00002e5d      0x4a8 build/default/production/_ext/1593096446/plib_nvmctrl.o
- .debug_line    0x00003305      0x420 build/default/production/_ext/1865521619/plib_port.o
- .debug_line    0x00003725      0x43a build/default/production/_ext/60180175/plib_rtc_timer.o
- .debug_line    0x00003b5f      0x5a9 build/default/production/_ext/17022449/plib_sercom4_spi_master.o
- .debug_line    0x00004108      0x1f3 build/default/production/_ext/60184501/plib_wdt.o
- .debug_line    0x000042fb      0x2ad build/default/production/_ext/1171490990/initialization.o
- .debug_line    0x000045a8       0xbf build/default/production/_ext/1171490990/interrupts.o
- .debug_line    0x00004667       0xd8 build/default/production/_ext/1171490990/exceptions.o
- .debug_line    0x0000473f      0x263 build/default/production/_ext/1171490990/startup_xc32.o
- .debug_line    0x000049a2      0xace build/default/production/_ext/856877424/filament.o
- .debug_line    0x00005470      0x2a8 build/default/production/_ext/1360937237/main.o
- .debug_line    0x00005718      0x163 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
- .debug_line    0x0000587b      0x165 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
- .debug_line    0x000059e0      0x162 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
- .debug_line    0x00005b42      0x1da D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
- .debug_line    0x00005d1c       0xb5 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(libc.o)
- .debug_line    0x00005dd1       0xfb D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
- .debug_line    0x00005ecc      0x11c D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
- .debug_line    0x00005fe8      0x126 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
+.debug_line     0x00000000     0x6673
+ .debug_line    0x00000000      0x5f0 build/default/production/_ext/659850406/adc.o
+ .debug_line    0x000005f0      0x3b6 build/default/production/_ext/1042908558/protocol.o
+ .debug_line    0x000009a6      0xebb build/default/production/_ext/1894469536/MET_can_protocol.o
+ .debug_line    0x00001861      0x407 build/default/production/_ext/60163342/plib_adc0.o
+ .debug_line    0x00001c68      0x407 build/default/production/_ext/60163342/plib_adc1.o
+ .debug_line    0x0000206f      0x8f3 build/default/production/_ext/60165182/plib_can0.o
+ .debug_line    0x00002962      0x415 build/default/production/_ext/1984496892/plib_clock.o
+ .debug_line    0x00002d77      0x141 build/default/production/_ext/60167341/plib_eic.o
+ .debug_line    0x00002eb8       0x66 build/default/production/_ext/1986646378/plib_evsys.o
+ .debug_line    0x00002f1e      0x366 build/default/production/_ext/1865468468/plib_nvic.o
+ .debug_line    0x00003284      0x4a8 build/default/production/_ext/1593096446/plib_nvmctrl.o
+ .debug_line    0x0000372c      0x420 build/default/production/_ext/1865521619/plib_port.o
+ .debug_line    0x00003b4c      0x43a build/default/production/_ext/60180175/plib_rtc_timer.o
+ .debug_line    0x00003f86      0x5a9 build/default/production/_ext/17022449/plib_sercom4_spi_master.o
+ .debug_line    0x0000452f      0x1f3 build/default/production/_ext/60184501/plib_wdt.o
+ .debug_line    0x00004722      0x2ad build/default/production/_ext/1171490990/initialization.o
+ .debug_line    0x000049cf       0xbf build/default/production/_ext/1171490990/interrupts.o
+ .debug_line    0x00004a8e       0xd8 build/default/production/_ext/1171490990/exceptions.o
+ .debug_line    0x00004b66      0x263 build/default/production/_ext/1171490990/startup_xc32.o
+ .debug_line    0x00004dc9      0xc0c build/default/production/_ext/856877424/filament.o
+ .debug_line    0x000059d5      0x2a8 build/default/production/_ext/1360937237/main.o
+ .debug_line    0x00005c7d      0x163 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+ .debug_line    0x00005de0      0x165 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
+ .debug_line    0x00005f45      0x162 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
+ .debug_line    0x000060a7      0x1da D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
+ .debug_line    0x00006281       0xb5 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(libc.o)
+ .debug_line    0x00006336       0xfb D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
+ .debug_line    0x00006431      0x11c D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
+ .debug_line    0x0000654d      0x126 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
-.debug_str      0x00000000     0x61b9
- .debug_str     0x00000000     0x61b9 build/default/production/_ext/659850406/adc.o
-                                0x71c (size before relaxing)
- .debug_str     0x000061b9      0x8d7 build/default/production/_ext/1042908558/protocol.o
- .debug_str     0x000061b9     0x109e build/default/production/_ext/1894469536/MET_can_protocol.o
- .debug_str     0x000061b9      0x963 build/default/production/_ext/60163342/plib_adc0.o
- .debug_str     0x000061b9      0x963 build/default/production/_ext/60163342/plib_adc1.o
- .debug_str     0x000061b9      0xe9b build/default/production/_ext/60165182/plib_can0.o
- .debug_str     0x000061b9      0x64f build/default/production/_ext/1984496892/plib_clock.o
- .debug_str     0x000061b9      0x368 build/default/production/_ext/60167341/plib_eic.o
- .debug_str     0x000061b9      0x29a build/default/production/_ext/1986646378/plib_evsys.o
- .debug_str     0x000061b9      0xc13 build/default/production/_ext/1865468468/plib_nvic.o
- .debug_str     0x000061b9      0x64b build/default/production/_ext/1593096446/plib_nvmctrl.o
- .debug_str     0x000061b9      0x8ac build/default/production/_ext/1865521619/plib_port.o
- .debug_str     0x000061b9      0x75b build/default/production/_ext/60180175/plib_rtc_timer.o
- .debug_str     0x000061b9      0x6f6 build/default/production/_ext/17022449/plib_sercom4_spi_master.o
- .debug_str     0x000061b9      0x34a build/default/production/_ext/60184501/plib_wdt.o
- .debug_str     0x000061b9      0x350 build/default/production/_ext/1171490990/initialization.o
- .debug_str     0x000061b9      0xf3a build/default/production/_ext/1171490990/interrupts.o
- .debug_str     0x000061b9      0x2f9 build/default/production/_ext/1171490990/exceptions.o
- .debug_str     0x000061b9      0x457 build/default/production/_ext/1171490990/startup_xc32.o
- .debug_str     0x000061b9      0x89d build/default/production/_ext/856877424/filament.o
- .debug_str     0x000061b9      0x58c build/default/production/_ext/1360937237/main.o
- .debug_str     0x000061b9      0x2f6 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
- .debug_str     0x000061b9      0x256 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
- .debug_str     0x000061b9      0x242 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
- .debug_str     0x000061b9      0x3e4 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
- .debug_str     0x000061b9      0x34f D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(libc.o)
- .debug_str     0x000061b9      0x24f D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
- .debug_str     0x000061b9      0x287 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
- .debug_str     0x000061b9      0x28e D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
+.debug_str      0x00000000     0x622c
+ .debug_str     0x00000000     0x622c build/default/production/_ext/659850406/adc.o
+                                0x725 (size before relaxing)
+ .debug_str     0x0000622c      0x8d3 build/default/production/_ext/1042908558/protocol.o
+ .debug_str     0x0000622c     0x109e build/default/production/_ext/1894469536/MET_can_protocol.o
+ .debug_str     0x0000622c      0x963 build/default/production/_ext/60163342/plib_adc0.o
+ .debug_str     0x0000622c      0x963 build/default/production/_ext/60163342/plib_adc1.o
+ .debug_str     0x0000622c      0xe9b build/default/production/_ext/60165182/plib_can0.o
+ .debug_str     0x0000622c      0x64f build/default/production/_ext/1984496892/plib_clock.o
+ .debug_str     0x0000622c      0x368 build/default/production/_ext/60167341/plib_eic.o
+ .debug_str     0x0000622c      0x29a build/default/production/_ext/1986646378/plib_evsys.o
+ .debug_str     0x0000622c      0xc13 build/default/production/_ext/1865468468/plib_nvic.o
+ .debug_str     0x0000622c      0x64b build/default/production/_ext/1593096446/plib_nvmctrl.o
+ .debug_str     0x0000622c      0x8ac build/default/production/_ext/1865521619/plib_port.o
+ .debug_str     0x0000622c      0x75b build/default/production/_ext/60180175/plib_rtc_timer.o
+ .debug_str     0x0000622c      0x6f6 build/default/production/_ext/17022449/plib_sercom4_spi_master.o
+ .debug_str     0x0000622c      0x34a build/default/production/_ext/60184501/plib_wdt.o
+ .debug_str     0x0000622c      0x350 build/default/production/_ext/1171490990/initialization.o
+ .debug_str     0x0000622c      0xf3a build/default/production/_ext/1171490990/interrupts.o
+ .debug_str     0x0000622c      0x2f9 build/default/production/_ext/1171490990/exceptions.o
+ .debug_str     0x0000622c      0x457 build/default/production/_ext/1171490990/startup_xc32.o
+ .debug_str     0x0000622c      0x924 build/default/production/_ext/856877424/filament.o
+ .debug_str     0x0000622c      0x58c build/default/production/_ext/1360937237/main.o
+ .debug_str     0x0000622c      0x2f6 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+ .debug_str     0x0000622c      0x256 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
+ .debug_str     0x0000622c      0x242 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
+ .debug_str     0x0000622c      0x3e4 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
+ .debug_str     0x0000622c      0x34f D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(libc.o)
+ .debug_str     0x0000622c      0x24f D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
+ .debug_str     0x0000622c      0x287 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
+ .debug_str     0x0000622c      0x28e D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
-.debug_frame    0x00000000      0xfa0
- .debug_frame   0x00000000       0x68 build/default/production/_ext/659850406/adc.o
- .debug_frame   0x00000068      0x144 build/default/production/_ext/1042908558/protocol.o
- .debug_frame   0x000001ac      0x1e8 build/default/production/_ext/1894469536/MET_can_protocol.o
- .debug_frame   0x00000394       0xf8 build/default/production/_ext/60163342/plib_adc0.o
- .debug_frame   0x0000048c       0xf8 build/default/production/_ext/60163342/plib_adc1.o
- .debug_frame   0x00000584      0x184 build/default/production/_ext/60165182/plib_can0.o
- .debug_frame   0x00000708       0x20 build/default/production/_ext/1984496892/plib_clock.o
- .debug_frame   0x00000728       0x20 build/default/production/_ext/60167341/plib_eic.o
- .debug_frame   0x00000748       0x20 build/default/production/_ext/1986646378/plib_evsys.o
- .debug_frame   0x00000768       0x50 build/default/production/_ext/1865468468/plib_nvic.o
- .debug_frame   0x000007b8      0x160 build/default/production/_ext/1593096446/plib_nvmctrl.o
- .debug_frame   0x00000918       0xd4 build/default/production/_ext/1865521619/plib_port.o
- .debug_frame   0x000009ec      0x128 build/default/production/_ext/60180175/plib_rtc_timer.o
- .debug_frame   0x00000b14       0x90 build/default/production/_ext/17022449/plib_sercom4_spi_master.o
- .debug_frame   0x00000ba4       0x50 build/default/production/_ext/60184501/plib_wdt.o
- .debug_frame   0x00000bf4       0x28 build/default/production/_ext/1171490990/initialization.o
- .debug_frame   0x00000c1c       0x20 build/default/production/_ext/1171490990/interrupts.o
- .debug_frame   0x00000c3c       0x70 build/default/production/_ext/1171490990/exceptions.o
- .debug_frame   0x00000cac       0x38 build/default/production/_ext/1171490990/startup_xc32.o
- .debug_frame   0x00000ce4      0x174 build/default/production/_ext/856877424/filament.o
- .debug_frame   0x00000e58       0x38 build/default/production/_ext/1360937237/main.o
- .debug_frame   0x00000e90       0x4c D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
- .debug_frame   0x00000edc       0x20 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
- .debug_frame   0x00000efc       0x20 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
- .debug_frame   0x00000f1c       0x3c D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
- .debug_frame   0x00000f58       0x20 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
- .debug_frame   0x00000f78       0x28 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
+.debug_frame    0x00000000      0xfb0
+ .debug_frame   0x00000000       0x6c build/default/production/_ext/659850406/adc.o
+ .debug_frame   0x0000006c      0x144 build/default/production/_ext/1042908558/protocol.o
+ .debug_frame   0x000001b0      0x1e8 build/default/production/_ext/1894469536/MET_can_protocol.o
+ .debug_frame   0x00000398       0xf8 build/default/production/_ext/60163342/plib_adc0.o
+ .debug_frame   0x00000490       0xf8 build/default/production/_ext/60163342/plib_adc1.o
+ .debug_frame   0x00000588      0x184 build/default/production/_ext/60165182/plib_can0.o
+ .debug_frame   0x0000070c       0x20 build/default/production/_ext/1984496892/plib_clock.o
+ .debug_frame   0x0000072c       0x20 build/default/production/_ext/60167341/plib_eic.o
+ .debug_frame   0x0000074c       0x20 build/default/production/_ext/1986646378/plib_evsys.o
+ .debug_frame   0x0000076c       0x50 build/default/production/_ext/1865468468/plib_nvic.o
+ .debug_frame   0x000007bc      0x160 build/default/production/_ext/1593096446/plib_nvmctrl.o
+ .debug_frame   0x0000091c       0xd4 build/default/production/_ext/1865521619/plib_port.o
+ .debug_frame   0x000009f0      0x128 build/default/production/_ext/60180175/plib_rtc_timer.o
+ .debug_frame   0x00000b18       0x90 build/default/production/_ext/17022449/plib_sercom4_spi_master.o
+ .debug_frame   0x00000ba8       0x50 build/default/production/_ext/60184501/plib_wdt.o
+ .debug_frame   0x00000bf8       0x28 build/default/production/_ext/1171490990/initialization.o
+ .debug_frame   0x00000c20       0x20 build/default/production/_ext/1171490990/interrupts.o
+ .debug_frame   0x00000c40       0x70 build/default/production/_ext/1171490990/exceptions.o
+ .debug_frame   0x00000cb0       0x38 build/default/production/_ext/1171490990/startup_xc32.o
+ .debug_frame   0x00000ce8      0x180 build/default/production/_ext/856877424/filament.o
+ .debug_frame   0x00000e68       0x38 build/default/production/_ext/1360937237/main.o
+ .debug_frame   0x00000ea0       0x4c D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+ .debug_frame   0x00000eec       0x20 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
+ .debug_frame   0x00000f0c       0x20 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
+ .debug_frame   0x00000f2c       0x3c D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
+ .debug_frame   0x00000f68       0x20 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
+ .debug_frame   0x00000f88       0x28 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
 .note.GNU-stack
                 0x00000000        0x0
@@ -1281,8 +1282,8 @@ LOAD data_init
                 0x20000a38       0x28 build/default/production/_ext/60165182/plib_can0.o
 
 .bss.FIL_Data%6
-                0x20000a60       0x28
- .bss.FIL_Data  0x20000a60       0x28 build/default/production/_ext/856877424/filament.o
+                0x20000a60       0x26
+ .bss.FIL_Data  0x20000a60       0x26 build/default/production/_ext/856877424/filament.o
                 0x20000a60                FIL_Data
 
 .bss.MET_Can_Protocol_RxTx_Struct%7
@@ -1313,81 +1314,86 @@ LOAD data_init
                 0x20000af8        0x8 build/default/production/_ext/60163342/plib_adc1.o
                 0x20000af8                ADC1_CallbackObject
 
-.bss.FilamentStatusRegister%13
-                0x20000b00        0x5
+.bss.ADC_Data%13
+                0x20000b00        0x6
+ .bss.ADC_Data  0x20000b00        0x6 build/default/production/_ext/659850406/adc.o
+                0x20000b00                ADC_Data
+
+.bss.FilamentStatusRegister%14
+                0x20000b08        0x5
  .bss.FilamentStatusRegister
-                0x20000b00        0x5 build/default/production/_ext/1042908558/protocol.o
-                0x20000b00                FilamentStatusRegister
+                0x20000b08        0x5 build/default/production/_ext/1042908558/protocol.o
+                0x20000b08                FilamentStatusRegister
 
-.bss.ADC_Data%14
-                0x20000b08        0x4
- .bss.ADC_Data  0x20000b08        0x4 build/default/production/_ext/659850406/adc.o
-                0x20000b08                ADC_Data
+.bss%15         0x20000b10        0x4
+ .bss           0x20000b10        0x4 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
 
-.bss%15         0x20000b0c        0x4
- .bss           0x20000b0c        0x4 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
-
-.bss%16         0x20000b10        0x4
- .bss           0x20000b10        0x4 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
-                0x20000b10                __environ
-                0x20000b10                environ
-                0x20000b10                ___environ
-                0x20000b10                _environ
+.bss%16         0x20000b14        0x4
+ .bss           0x20000b14        0x4 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__environ.o)
+                0x20000b14                __environ
+                0x20000b14                environ
+                0x20000b14                ___environ
+                0x20000b14                _environ
 
 .bss.lastSequence.0%17
-                0x20000b05        0x1
+                0x20000a86        0x1
  .bss.lastSequence.0
-                0x20000b05        0x1 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x20000a86        0x1 build/default/production/_ext/1894469536/MET_can_protocol.o
 
 .bss.rxBootloaderErrorTrigger%18
-                0x20000b06        0x1
+                0x20000a87        0x1
  .bss.rxBootloaderErrorTrigger
-                0x20000b06        0x1 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x20000a87        0x1 build/default/production/_ext/1894469536/MET_can_protocol.o
 
 .bss.rxBootloaderReceptionTrigger%19
-                0x20000b07        0x1
+                0x20000b06        0x1
  .bss.rxBootloaderReceptionTrigger
-                0x20000b07        0x1 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x20000b06        0x1 build/default/production/_ext/1894469536/MET_can_protocol.o
 
 .bss.rxErrorTrigger%20
-                0x20000b14        0x1
+                0x20000b07        0x1
  .bss.rxErrorTrigger
-                0x20000b14        0x1 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x20000b07        0x1 build/default/production/_ext/1894469536/MET_can_protocol.o
 
 .bss.rxReceptionTrigger%21
-                0x20000b15        0x1
+                0x20000b0d        0x1
  .bss.rxReceptionTrigger
-                0x20000b15        0x1 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x20000b0d        0x1 build/default/production/_ext/1894469536/MET_can_protocol.o
 
 .bss.msgFrameAttr0%22
-                0x20000b16        0x1
+                0x20000b0e        0x1
  .bss.msgFrameAttr0
-                0x20000b16        0x1 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x20000b16                msgFrameAttr0
+                0x20000b0e        0x1 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x20000b0e                msgFrameAttr0
 
 .bss.messageMarker.0%23
-                0x20000b17        0x1
+                0x20000b0f        0x1
  .bss.messageMarker.0
-                0x20000b17        0x1 build/default/production/_ext/60165182/plib_can0.o
+                0x20000b0f        0x1 build/default/production/_ext/60165182/plib_can0.o
 
-.bss.trigger_time%24
+.bss.calibrated.0%24
                 0x20000b18        0x1
- .bss.trigger_time
-                0x20000b18        0x1 build/default/production/_ext/1360937237/main.o
+ .bss.calibrated.0
+                0x20000b18        0x1 build/default/production/_ext/856877424/filament.o
 
-.data.FilamentDgnRegister%25
+.bss.trigger_time%25
+                0x20000b19        0x1
+ .bss.trigger_time
+                0x20000b19        0x1 build/default/production/_ext/1360937237/main.o
+
+.data.FilamentDgnRegister%26
                 0x20000b1c        0x5
  .data.FilamentDgnRegister
                 0x20000b1c        0x5 build/default/production/_ext/1042908558/protocol.o
                 0x20000b1c                FilamentDgnRegister
 
-.data.FilamentMonitorRegister%26
+.data.FilamentMonitorRegister%27
                 0x20000b24        0x5
  .data.FilamentMonitorRegister
                 0x20000b24        0x5 build/default/production/_ext/1042908558/protocol.o
                 0x20000b24                FilamentMonitorRegister
 
-.data.SmartEEPROM32%27
+.data.SmartEEPROM32%28
                 0x20000b2c        0x4
  .data.SmartEEPROM32
                 0x20000b2c        0x4 build/default/production/_ext/1894469536/MET_can_protocol.o
@@ -1396,696 +1402,696 @@ LOAD data_init
 .eh_frame%z6    0x00000000        0x0
  .eh_frame      0x00000000        0x0 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.text.MET_Can_Protocol_Loop%28
+.text.MET_Can_Protocol_Loop%29
                 0x00000280      0x3f8
  .text.MET_Can_Protocol_Loop
                 0x00000280      0x3f8 build/default/production/_ext/1894469536/MET_can_protocol.o
                 0x00000280                MET_Can_Protocol_Loop
 
-.text.Filament15msCallback%29
-                0x00000678      0x36c
+.text.Filament15msCallback%30
+                0x00000678      0x3e4
  .text.Filament15msCallback
-                0x00000678      0x36c build/default/production/_ext/856877424/filament.o
+                0x00000678      0x3e4 build/default/production/_ext/856877424/filament.o
                 0x00000678                Filament15msCallback
 
-.text.CAN0_InterruptHandler%30
-                0x000009e4      0x188
+.text.ADC1_VFIL_Callback%31
+                0x00000a60      0x3d0
+ .text.ADC1_VFIL_Callback
+                0x00000a60      0x3d0 build/default/production/_ext/659850406/adc.o
+
+.text.CAN0_InterruptHandler%32
+                0x00000e30      0x188
  .text.CAN0_InterruptHandler
-                0x000009e4      0x188 build/default/production/_ext/60165182/plib_can0.o
-                0x000009e4                CAN0_InterruptHandler
+                0x00000e30      0x188 build/default/production/_ext/60165182/plib_can0.o
+                0x00000e30                CAN0_InterruptHandler
 
-.text.SERCOM4_SPI_WriteRead%31
-                0x00000b6c      0x178
+.text.SERCOM4_SPI_WriteRead%33
+                0x00000fb8      0x178
  .text.SERCOM4_SPI_WriteRead
-                0x00000b6c      0x178 build/default/production/_ext/17022449/plib_sercom4_spi_master.o
-                0x00000b6c                SERCOM4_SPI_WriteRead
+                0x00000fb8      0x178 build/default/production/_ext/17022449/plib_sercom4_spi_master.o
+                0x00000fb8                SERCOM4_SPI_WriteRead
 
-.text.CLOCK_Initialize%32
-                0x00000ce4      0x150
+.text.CLOCK_Initialize%34
+                0x00001130      0x150
  .text.CLOCK_Initialize
-                0x00000ce4      0x150 build/default/production/_ext/1984496892/plib_clock.o
-                0x00000ce4                CLOCK_Initialize
+                0x00001130      0x150 build/default/production/_ext/1984496892/plib_clock.o
+                0x00001130                CLOCK_Initialize
 
-.text.MET_Can_Protocol_Init%33
-                0x00000e34      0x140
+.dinit%35       0x00001280      0x150
+ .dinit         0x00001280      0x150 data_init
+
+.text.MET_Can_Protocol_Init%36
+                0x000013d0      0x140
  .text.MET_Can_Protocol_Init
-                0x00000e34      0x140 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x00000e34                MET_Can_Protocol_Init
+                0x000013d0      0x140 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x000013d0                MET_Can_Protocol_Init
 
-.text.__aeabi_dmul%34
-                0x00000f74      0x130
+.text.__aeabi_dmul%37
+                0x00001510      0x130
  .text.__aeabi_dmul
-                0x00000f74      0x130 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dmul.o)
-                0x00000f74                __aeabi_dmul
+                0x00001510      0x130 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dmul.o)
+                0x00001510                __aeabi_dmul
 
-.dinit%35       0x000010a4      0x130
- .dinit         0x000010a4      0x130 data_init
-
-.text.PORT_Initialize%36
-                0x000011d4      0x114
- .text.PORT_Initialize
-                0x000011d4      0x114 build/default/production/_ext/1865521619/plib_port.o
-                0x000011d4                PORT_Initialize
-
-.text.FilamentActivationSequence%37
-                0x000012e8      0x108
+.text.FilamentActivationSequence%38
+                0x00001640      0x11c
  .text.FilamentActivationSequence
-                0x000012e8      0x108 build/default/production/_ext/856877424/filament.o
-                0x000012e8                FilamentActivationSequence
+                0x00001640      0x11c build/default/production/_ext/856877424/filament.o
+                0x00001640                FilamentActivationSequence
 
-.text.CAN0_MessageTransmit%38
-                0x000013f0       0xb8
+.text.PORT_Initialize%39
+                0x0000175c      0x114
+ .text.PORT_Initialize
+                0x0000175c      0x114 build/default/production/_ext/1865521619/plib_port.o
+                0x0000175c                PORT_Initialize
+
+.text.CAN0_MessageTransmit%40
+                0x00001870       0xb8
  .text.CAN0_MessageTransmit
-                0x000013f0       0xb8 build/default/production/_ext/60165182/plib_can0.o
-                0x000013f0                CAN0_MessageTransmit
+                0x00001870       0xb8 build/default/production/_ext/60165182/plib_can0.o
+                0x00001870                CAN0_MessageTransmit
 
-.text.FilamentSetFocus%39
-                0x000014a8       0x94
- .text.FilamentSetFocus
-                0x000014a8       0x94 build/default/production/_ext/856877424/filament.o
-
-.text.CAN0_MessageRAMConfigSet%40
-                0x0000153c       0x90
+.text.CAN0_MessageRAMConfigSet%41
+                0x00001928       0x90
  .text.CAN0_MessageRAMConfigSet
-                0x0000153c       0x90 build/default/production/_ext/60165182/plib_can0.o
-                0x0000153c                CAN0_MessageRAMConfigSet
+                0x00001928       0x90 build/default/production/_ext/60165182/plib_can0.o
+                0x00001928                CAN0_MessageRAMConfigSet
 
-.text.Reset_Handler%41
-                0x000015cc       0x90
+.text.Reset_Handler%42
+                0x000019b8       0x90
  .text.Reset_Handler
-                0x000015cc       0x90 build/default/production/_ext/1171490990/startup_xc32.o
-                0x000015cc                Reset_Handler
+                0x000019b8       0x90 build/default/production/_ext/1171490990/startup_xc32.o
+                0x000019b8                Reset_Handler
 
-.text.main%42   0x0000165c       0x90
- .text.main     0x0000165c       0x90 build/default/production/_ext/1360937237/main.o
-                0x0000165c                main
-
-.text.CAN0_Initialize%43
-                0x000016ec       0x80
- .text.CAN0_Initialize
-                0x000016ec       0x80 build/default/production/_ext/60165182/plib_can0.o
-                0x000016ec                CAN0_Initialize
-
-.text.FilamentSetTarget%44
-                0x0000176c       0x7c
- .text.FilamentSetTarget
-                0x0000176c       0x7c build/default/production/_ext/856877424/filament.o
-                0x0000176c                FilamentSetTarget
-
-.text.FilamentInit%45
-                0x000017e8       0x70
+.text.FilamentInit%43
+                0x00001a48       0x90
  .text.FilamentInit
-                0x000017e8       0x70 build/default/production/_ext/856877424/filament.o
-                0x000017e8                FilamentInit
+                0x00001a48       0x90 build/default/production/_ext/856877424/filament.o
+                0x00001a48                FilamentInit
 
-.text.ADC0_Initialize%46
-                0x00001858       0x68
- .text.ADC0_Initialize
-                0x00001858       0x68 build/default/production/_ext/60163342/plib_adc0.o
-                0x00001858                ADC0_Initialize
+.text.main%44   0x00001ad8       0x90
+ .text.main     0x00001ad8       0x90 build/default/production/_ext/1360937237/main.o
+                0x00001ad8                main
 
-.text.ADC1_Initialize%47
-                0x000018c0       0x68
- .text.ADC1_Initialize
-                0x000018c0       0x68 build/default/production/_ext/60163342/plib_adc1.o
-                0x000018c0                ADC1_Initialize
+.text.ADC1_IFIL_Callback%45
+                0x00001b68       0x8c
+ .text.ADC1_IFIL_Callback
+                0x00001b68       0x8c build/default/production/_ext/659850406/adc.o
+
+.text.CAN0_Initialize%46
+                0x00001bf4       0x80
+ .text.CAN0_Initialize
+                0x00001bf4       0x80 build/default/production/_ext/60165182/plib_can0.o
+                0x00001bf4                CAN0_Initialize
+
+.text.FilamentSetFocus%47
+                0x00001c74       0x70
+ .text.FilamentSetFocus
+                0x00001c74       0x70 build/default/production/_ext/856877424/filament.o
 
 .text.FilamentSelect%48
-                0x00001928       0x68
+                0x00001ce4       0x70
  .text.FilamentSelect
-                0x00001928       0x68 build/default/production/_ext/856877424/filament.o
-                0x00001928                FilamentSelect
+                0x00001ce4       0x70 build/default/production/_ext/856877424/filament.o
+                0x00001ce4                FilamentSelect
 
-.text.ADC1_IFIL_Callback%49
-                0x00001990       0x64
- .text.ADC1_IFIL_Callback
-                0x00001990       0x64 build/default/production/_ext/659850406/adc.o
+.text.ADC0_Initialize%49
+                0x00001d54       0x68
+ .text.ADC0_Initialize
+                0x00001d54       0x68 build/default/production/_ext/60163342/plib_adc0.o
+                0x00001d54                ADC0_Initialize
 
-.text.ADC1_VFIL_Callback%50
-                0x000019f8       0x64
- .text.ADC1_VFIL_Callback
-                0x000019f8       0x64 build/default/production/_ext/659850406/adc.o
+.text.ADC1_Initialize%50
+                0x00001dbc       0x68
+ .text.ADC1_Initialize
+                0x00001dbc       0x68 build/default/production/_ext/60163342/plib_adc1.o
+                0x00001dbc                ADC1_Initialize
 
-.text.__libc_start_init%51
-                0x00001a5c       0x5c
- .text.__libc_start_init
-                0x00001a5c       0x5c D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
-                0x00001a5c                __libc_init_array
-
-.text.MET_Can_AppRestartCallback%52
-                0x00001ab8       0x58
- .text.MET_Can_AppRestartCallback
-                0x00001ab8       0x58 build/default/production/_ext/1894469536/MET_can_protocol.o
-
-.text.NVIC_Initialize%53
-                0x00001b10       0x54
- .text.NVIC_Initialize
-                0x00001b10       0x54 build/default/production/_ext/1865468468/plib_nvic.o
-                0x00001b10                NVIC_Initialize
-
-.text.FilamentSetDetection%54
-                0x00001b64       0x54
+.text.FilamentSetDetection%51
+                0x00001e24       0x5c
  .text.FilamentSetDetection
-                0x00001b64       0x54 build/default/production/_ext/856877424/filament.o
-                0x00001b64                FilamentSetDetection
+                0x00001e24       0x5c build/default/production/_ext/856877424/filament.o
+                0x00001e24                FilamentSetDetection
 
-.text.ApplicationProtocolCommandHandler%55
-                0x00001bb8       0x50
+.text.__libc_start_init%52
+                0x00001e80       0x5c
+ .text.__libc_start_init
+                0x00001e80       0x5c D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
+                0x00001e80                __libc_init_array
+
+.text.MET_Can_AppRestartCallback%53
+                0x00001edc       0x58
+ .text.MET_Can_AppRestartCallback
+                0x00001edc       0x58 build/default/production/_ext/1894469536/MET_can_protocol.o
+
+.text.NVIC_Initialize%54
+                0x00001f34       0x54
+ .text.NVIC_Initialize
+                0x00001f34       0x54 build/default/production/_ext/1865468468/plib_nvic.o
+                0x00001f34                NVIC_Initialize
+
+.text.FilamentSetTarget%55
+                0x00001f88       0x54
+ .text.FilamentSetTarget
+                0x00001f88       0x54 build/default/production/_ext/856877424/filament.o
+                0x00001f88                FilamentSetTarget
+
+.text.ApplicationProtocolCommandHandler%56
+                0x00001fdc       0x50
  .text.ApplicationProtocolCommandHandler
-                0x00001bb8       0x50 build/default/production/_ext/1042908558/protocol.o
+                0x00001fdc       0x50 build/default/production/_ext/1042908558/protocol.o
 
-.text.FilamentRMSCurrentSet%56
-                0x00001c08       0x4c
- .text.FilamentRMSCurrentSet
-                0x00001c08       0x4c build/default/production/_ext/856877424/filament.o
+.text.FilamentCurrentSet%57
+                0x0000202c       0x50
+ .text.FilamentCurrentSet
+                0x0000202c       0x50 build/default/production/_ext/856877424/filament.o
 
-.text.rtcEventHandler%57
-                0x00001c54       0x48
+.text.rtcEventHandler%58
+                0x0000207c       0x48
  .text.rtcEventHandler
-                0x00001c54       0x48 build/default/production/_ext/1360937237/main.o
+                0x0000207c       0x48 build/default/production/_ext/1360937237/main.o
 
-.text.CAN0_MessageReceive%58
-                0x00001c9c       0x44
+.text.CAN0_MessageReceive%59
+                0x000020c4       0x44
  .text.CAN0_MessageReceive
-                0x00001c9c       0x44 build/default/production/_ext/60165182/plib_can0.o
-                0x00001c9c                CAN0_MessageReceive
+                0x000020c4       0x44 build/default/production/_ext/60165182/plib_can0.o
+                0x000020c4                CAN0_MessageReceive
 
-.text.RTC_Initialize%59
-                0x00001ce0       0x44
+.text.RTC_Initialize%60
+                0x00002108       0x44
  .text.RTC_Initialize
-                0x00001ce0       0x44 build/default/production/_ext/60180175/plib_rtc_timer.o
-                0x00001ce0                RTC_Initialize
+                0x00002108       0x44 build/default/production/_ext/60180175/plib_rtc_timer.o
+                0x00002108                RTC_Initialize
 
-.text%60        0x00001d24       0x40
- .text          0x00001d24       0x40 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+.text%61        0x0000214c       0x40
+ .text          0x0000214c       0x40 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.text.MET_Can_Protocol_Reception_Callback%61
-                0x00001d64       0x3c
- .text.MET_Can_Protocol_Reception_Callback
-                0x00001d64       0x3c build/default/production/_ext/1894469536/MET_can_protocol.o
-
-.text.CAN0_ErrorGet%62
-                0x00001da0       0x3a
- .text.CAN0_ErrorGet
-                0x00001da0       0x3a build/default/production/_ext/60165182/plib_can0.o
-                0x00001da0                CAN0_ErrorGet
-
-.text.MET_Can_Protocol_Reception_Trigger%63
-                0x00001ddc       0x38
- .text.MET_Can_Protocol_Reception_Trigger
-                0x00001ddc       0x38 build/default/production/_ext/1894469536/MET_can_protocol.o
-
-.text.EIC_Initialize%64
-                0x00001e14       0x38
- .text.EIC_Initialize
-                0x00001e14       0x38 build/default/production/_ext/60167341/plib_eic.o
-                0x00001e14                EIC_Initialize
-
-.text.FilamentSyncSetMode%65
-                0x00001e4c       0x38
- .text.FilamentSyncSetMode
-                0x00001e4c       0x38 build/default/production/_ext/856877424/filament.o
-                0x00001e4c                FilamentSyncSetMode
-
-.text.FilamentCalibratedValue%66
-                0x00001e84       0x38
+.text.FilamentCalibratedValue%62
+                0x0000218c       0x40
  .text.FilamentCalibratedValue
-                0x00001e84       0x38 build/default/production/_ext/856877424/filament.o
-                0x00001e84                FilamentCalibratedValue
+                0x0000218c       0x40 build/default/production/_ext/856877424/filament.o
+                0x0000218c                FilamentCalibratedValue
 
-.text.__aeabi_dcmpgt%67
-                0x00001ebc       0x38
+.text.MET_Can_Protocol_Reception_Callback%63
+                0x000021cc       0x3c
+ .text.MET_Can_Protocol_Reception_Callback
+                0x000021cc       0x3c build/default/production/_ext/1894469536/MET_can_protocol.o
+
+.text.CAN0_ErrorGet%64
+                0x00002208       0x3a
+ .text.CAN0_ErrorGet
+                0x00002208       0x3a build/default/production/_ext/60165182/plib_can0.o
+                0x00002208                CAN0_ErrorGet
+
+.text.MET_Can_Protocol_Reception_Trigger%65
+                0x00002244       0x38
+ .text.MET_Can_Protocol_Reception_Trigger
+                0x00002244       0x38 build/default/production/_ext/1894469536/MET_can_protocol.o
+
+.text.EIC_Initialize%66
+                0x0000227c       0x38
+ .text.EIC_Initialize
+                0x0000227c       0x38 build/default/production/_ext/60167341/plib_eic.o
+                0x0000227c                EIC_Initialize
+
+.text.FilamentSyncSetMode%67
+                0x000022b4       0x38
+ .text.FilamentSyncSetMode
+                0x000022b4       0x38 build/default/production/_ext/856877424/filament.o
+                0x000022b4                FilamentSyncSetMode
+
+.text.__aeabi_dcmpgt%68
+                0x000022ec       0x38
  .text.__aeabi_dcmpgt
-                0x00001ebc       0x38 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dcmpgt.o)
-                0x00001ebc                __aeabi_dcmpgt
+                0x000022ec       0x38 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dcmpgt.o)
+                0x000022ec                __aeabi_dcmpgt
 
-.text.__aeabi_dcmplt%68
-                0x00001ef4       0x38
+.text.__aeabi_dcmplt%69
+                0x00002324       0x38
  .text.__aeabi_dcmplt
-                0x00001ef4       0x38 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dcmplt.o)
-                0x00001ef4                __aeabi_dcmplt
+                0x00002324       0x38 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dcmplt.o)
+                0x00002324                __aeabi_dcmplt
 
-.text._CMD_FILAMENT_SET_TARGET%69
-                0x00001f2c       0x34
+.text._CMD_FILAMENT_SET_TARGET%70
+                0x0000235c       0x34
  .text._CMD_FILAMENT_SET_TARGET
-                0x00001f2c       0x34 build/default/production/_ext/1042908558/protocol.o
-                0x00001f2c                _CMD_FILAMENT_SET_TARGET
+                0x0000235c       0x34 build/default/production/_ext/1042908558/protocol.o
+                0x0000235c                _CMD_FILAMENT_SET_TARGET
 
-.text.FilamentOff%70
-                0x00001f60       0x34
+.text.FilamentOff%71
+                0x00002390       0x34
  .text.FilamentOff
-                0x00001f60       0x34 build/default/production/_ext/856877424/filament.o
-                0x00001f60                FilamentOff
+                0x00002390       0x34 build/default/production/_ext/856877424/filament.o
+                0x00002390                FilamentOff
 
-.text.__pic32c_data_initialization%71
-                0x00001f94       0x34
+.text.__pic32c_data_initialization%72
+                0x000023c4       0x34
  .text.__pic32c_data_initialization
-                0x00001f94       0x34 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
-                0x00001f94                __pic32c_data_initialization
+                0x000023c4       0x34 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+                0x000023c4                __pic32c_data_initialization
 
-.text.__aeabi_f2d%72
-                0x00001fc8       0x34
+.text.__aeabi_f2d%73
+                0x000023f8       0x34
  .text.__aeabi_f2d
-                0x00001fc8       0x34 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_f2d.o)
-                0x00001fc8                __aeabi_f2d
+                0x000023f8       0x34 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_f2d.o)
+                0x000023f8                __aeabi_f2d
 
-.text._CMD_FILAMENT_SELECT%73
-                0x00001ffc       0x30
+.text._CMD_FILAMENT_SELECT%74
+                0x0000242c       0x30
  .text._CMD_FILAMENT_SELECT
-                0x00001ffc       0x30 build/default/production/_ext/1042908558/protocol.o
-                0x00001ffc                _CMD_FILAMENT_SELECT
+                0x0000242c       0x30 build/default/production/_ext/1042908558/protocol.o
+                0x0000242c                _CMD_FILAMENT_SELECT
 
-.text.SYS_Initialize%74
-                0x0000202c       0x30
+.text.SYS_Initialize%75
+                0x0000245c       0x30
  .text.SYS_Initialize
-                0x0000202c       0x30 build/default/production/_ext/1171490990/initialization.o
-                0x0000202c                SYS_Initialize
+                0x0000245c       0x30 build/default/production/_ext/1171490990/initialization.o
+                0x0000245c                SYS_Initialize
 
-.text.encodeStatusRegister%75
-                0x0000205c       0x2e
+.text.encodeStatusRegister%76
+                0x0000248c       0x2e
  .text.encodeStatusRegister
-                0x0000205c       0x2e build/default/production/_ext/1042908558/protocol.o
-                0x0000205c                encodeStatusRegister
+                0x0000248c       0x2e build/default/production/_ext/1042908558/protocol.o
+                0x0000248c                encodeStatusRegister
 
-.text.ADC0_RESRDY_InterruptHandler%76
-                0x0000208c       0x2c
+.text.ADC0_RESRDY_InterruptHandler%77
+                0x000024bc       0x2c
  .text.ADC0_RESRDY_InterruptHandler
-                0x0000208c       0x2c build/default/production/_ext/60163342/plib_adc0.o
-                0x0000208c                ADC0_RESRDY_InterruptHandler
+                0x000024bc       0x2c build/default/production/_ext/60163342/plib_adc0.o
+                0x000024bc                ADC0_RESRDY_InterruptHandler
 
-.text.ADC1_RESRDY_InterruptHandler%77
-                0x000020b8       0x2c
+.text.ADC1_RESRDY_InterruptHandler%78
+                0x000024e8       0x2c
  .text.ADC1_RESRDY_InterruptHandler
-                0x000020b8       0x2c build/default/production/_ext/60163342/plib_adc1.o
-                0x000020b8                ADC1_RESRDY_InterruptHandler
+                0x000024e8       0x2c build/default/production/_ext/60163342/plib_adc1.o
+                0x000024e8                ADC1_RESRDY_InterruptHandler
 
-.text.SERCOM4_SPI_Initialize%78
-                0x000020e4       0x2c
+.text.SERCOM4_SPI_Initialize%79
+                0x00002514       0x2c
  .text.SERCOM4_SPI_Initialize
-                0x000020e4       0x2c build/default/production/_ext/17022449/plib_sercom4_spi_master.o
-                0x000020e4                SERCOM4_SPI_Initialize
+                0x00002514       0x2c build/default/production/_ext/17022449/plib_sercom4_spi_master.o
+                0x00002514                SERCOM4_SPI_Initialize
 
-.text.ApplicationProtocolInit%79
-                0x00002110       0x28
+.text.ApplicationProtocolInit%80
+                0x00002540       0x28
  .text.ApplicationProtocolInit
-                0x00002110       0x28 build/default/production/_ext/1042908558/protocol.o
-                0x00002110                ApplicationProtocolInit
+                0x00002540       0x28 build/default/production/_ext/1042908558/protocol.o
+                0x00002540                ApplicationProtocolInit
 
-.text._CMD_FILAMENT_SYNC%80
-                0x00002138       0x28
+.text._CMD_FILAMENT_SYNC%81
+                0x00002568       0x28
  .text._CMD_FILAMENT_SYNC
-                0x00002138       0x28 build/default/production/_ext/1042908558/protocol.o
-                0x00002138                _CMD_FILAMENT_SYNC
+                0x00002568       0x28 build/default/production/_ext/1042908558/protocol.o
+                0x00002568                _CMD_FILAMENT_SYNC
 
-.text.RTC_InterruptHandler%81
-                0x00002160       0x28
+.text.RTC_InterruptHandler%82
+                0x00002590       0x28
  .text.RTC_InterruptHandler
-                0x00002160       0x28 build/default/production/_ext/60180175/plib_rtc_timer.o
-                0x00002160                RTC_InterruptHandler
+                0x00002590       0x28 build/default/production/_ext/60180175/plib_rtc_timer.o
+                0x00002590                RTC_InterruptHandler
 
-.text.SyncGetInput%82
-                0x00002188       0x28
+.text.SyncGetInput%83
+                0x000025b8       0x28
  .text.SyncGetInput
-                0x00002188       0x28 build/default/production/_ext/856877424/filament.o
+                0x000025b8       0x28 build/default/production/_ext/856877424/filament.o
 
-.text.ADCInit%83
-                0x000021b0       0x24
- .text.ADCInit  0x000021b0       0x24 build/default/production/_ext/659850406/adc.o
-                0x000021b0                ADCInit
+.text.ADCInit%84
+                0x000025e0       0x24
+ .text.ADCInit  0x000025e0       0x24 build/default/production/_ext/659850406/adc.o
+                0x000025e0                ADCInit
 
-.text._CMD_FILAMENT_DETECTION%84
-                0x000021d4       0x24
+.text._CMD_FILAMENT_DETECTION%85
+                0x00002604       0x24
  .text._CMD_FILAMENT_DETECTION
-                0x000021d4       0x24 build/default/production/_ext/1042908558/protocol.o
-                0x000021d4                _CMD_FILAMENT_DETECTION
+                0x00002604       0x24 build/default/production/_ext/1042908558/protocol.o
+                0x00002604                _CMD_FILAMENT_DETECTION
 
-.text.ADC1_ChannelSelect%85
-                0x000021f8       0x24
+.text.ADC1_ChannelSelect%86
+                0x00002628       0x24
  .text.ADC1_ChannelSelect
-                0x000021f8       0x24 build/default/production/_ext/60163342/plib_adc1.o
-                0x000021f8                ADC1_ChannelSelect
+                0x00002628       0x24 build/default/production/_ext/60163342/plib_adc1.o
+                0x00002628                ADC1_ChannelSelect
 
-.text.__aeabi_d2uiz%86
-                0x0000221c       0x24
+.text.__aeabi_d2uiz%87
+                0x0000264c       0x24
  .text.__aeabi_d2uiz
-                0x0000221c       0x24 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_d2uiz.o)
-                0x0000221c                __aeabi_d2uiz
+                0x0000264c       0x24 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_d2uiz.o)
+                0x0000264c                __aeabi_d2uiz
 
-.text.__aeabi_i2d%87
-                0x00002240       0x22
+.text.__aeabi_i2d%88
+                0x00002670       0x22
  .text.__aeabi_i2d
-                0x00002240       0x22 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_i2d.o)
-                0x00002240                __aeabi_i2d
+                0x00002670       0x22 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_i2d.o)
+                0x00002670                __aeabi_i2d
 
-.text.MET_Can_Protocol_SetStatusReg%88
-                0x00002264       0x20
+.text.MET_Can_Protocol_SetStatusReg%89
+                0x00002694       0x20
  .text.MET_Can_Protocol_SetStatusReg
-                0x00002264       0x20 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x00002264                MET_Can_Protocol_SetStatusReg
+                0x00002694       0x20 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x00002694                MET_Can_Protocol_SetStatusReg
 
-.text.__dinit_copy%89
-                0x00002284       0x1e
+.text.__dinit_copy%90
+                0x000026b4       0x1e
  .text.__dinit_copy
-                0x00002284       0x1e D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
-                0x00002284                __dinit_copy_needed
-                0x00002284                __dinit_copy
+                0x000026b4       0x1e D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
+                0x000026b4                __dinit_copy_needed
+                0x000026b4                __dinit_copy
 
-.text.CAN0_RxCallbackRegister%90
-                0x000022a4       0x1c
+.text.CAN0_RxCallbackRegister%91
+                0x000026d4       0x1c
  .text.CAN0_RxCallbackRegister
-                0x000022a4       0x1c build/default/production/_ext/60165182/plib_can0.o
-                0x000022a4                CAN0_RxCallbackRegister
+                0x000026d4       0x1c build/default/production/_ext/60165182/plib_can0.o
+                0x000026d4                CAN0_RxCallbackRegister
 
-.text.RTC_Timer32Start%91
-                0x000022c0       0x1c
+.text.RTC_Timer32Start%92
+                0x000026f0       0x1c
  .text.RTC_Timer32Start
-                0x000022c0       0x1c build/default/production/_ext/60180175/plib_rtc_timer.o
-                0x000022c0                RTC_Timer32Start
+                0x000026f0       0x1c build/default/production/_ext/60180175/plib_rtc_timer.o
+                0x000026f0                RTC_Timer32Start
 
-.text.FilamentSetStatus%92
-                0x000022dc       0x1c
+.text.FilamentSetStatus%93
+                0x0000270c       0x1c
  .text.FilamentSetStatus
-                0x000022dc       0x1c build/default/production/_ext/856877424/filament.o
+                0x0000270c       0x1c build/default/production/_ext/856877424/filament.o
 
-.text._CMD_FILAMENT_OFF%93
-                0x000022f8       0x1a
+.text._CMD_FILAMENT_OFF%94
+                0x00002728       0x1a
  .text._CMD_FILAMENT_OFF
-                0x000022f8       0x1a build/default/production/_ext/1042908558/protocol.o
-                0x000022f8                _CMD_FILAMENT_OFF
+                0x00002728       0x1a build/default/production/_ext/1042908558/protocol.o
+                0x00002728                _CMD_FILAMENT_OFF
 
-.text.ADC1_Enable%94
-                0x00002314       0x18
+.text.ADC1_Enable%95
+                0x00002744       0x18
  .text.ADC1_Enable
-                0x00002314       0x18 build/default/production/_ext/60163342/plib_adc1.o
-                0x00002314                ADC1_Enable
+                0x00002744       0x18 build/default/production/_ext/60163342/plib_adc1.o
+                0x00002744                ADC1_Enable
 
-.text.ADC1_ConversionStart%95
-                0x0000232c       0x18
+.text.ADC1_ConversionStart%96
+                0x0000275c       0x18
  .text.ADC1_ConversionStart
-                0x0000232c       0x18 build/default/production/_ext/60163342/plib_adc1.o
-                0x0000232c                ADC1_ConversionStart
+                0x0000275c       0x18 build/default/production/_ext/60163342/plib_adc1.o
+                0x0000275c                ADC1_ConversionStart
 
-.text.WDT_Clear%96
-                0x00002344       0x18
+.text.WDT_Clear%97
+                0x00002774       0x18
  .text.WDT_Clear
-                0x00002344       0x18 build/default/production/_ext/60184501/plib_wdt.o
-                0x00002344                WDT_Clear
+                0x00002774       0x18 build/default/production/_ext/60184501/plib_wdt.o
+                0x00002774                WDT_Clear
 
-.text.memcpy%97
-                0x0000235c       0x18
- .text.memcpy   0x0000235c       0x18 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
-                0x0000235c                memcpy
+.text.memcpy%98
+                0x0000278c       0x18
+ .text.memcpy   0x0000278c       0x18 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
+                0x0000278c                memcpy
 
-.text.MET_Can_Protocol_returnCommandExecuted%98
-                0x00002374       0x14
+.text.MET_Can_Protocol_returnCommandExecuted%99
+                0x000027a4       0x14
  .text.MET_Can_Protocol_returnCommandExecuted
-                0x00002374       0x14 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x00002374                MET_Can_Protocol_returnCommandExecuted
+                0x000027a4       0x14 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x000027a4                MET_Can_Protocol_returnCommandExecuted
 
-.rodata%99      0x00002388       0x14
- .rodata        0x00002388       0x14 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+.rodata%100     0x000027b8       0x14
+ .rodata        0x000027b8       0x14 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
 
-.text.memset%100
-                0x0000239c       0x14
- .text.memset   0x0000239c       0x14 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
-                0x0000239c                memset
+.text.memset%101
+                0x000027cc       0x14
+ .text.memset   0x000027cc       0x14 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
+                0x000027cc                memset
 
-.text.__dinit_clear%101
-                0x000023b0       0x12
+.text.__dinit_clear%102
+                0x000027e0       0x12
  .text.__dinit_clear
-                0x000023b0       0x12 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
-                0x000023b0                __dinit_clear
-                0x000023b0                __dinit_clear_needed
+                0x000027e0       0x12 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
+                0x000027e0                __dinit_clear
+                0x000027e0                __dinit_clear_needed
 
-.text.MET_Can_Protocol_returnCommandError%102
-                0x000023c4       0x10
+.text.MET_Can_Protocol_returnCommandError%103
+                0x000027f4       0x10
  .text.MET_Can_Protocol_returnCommandError
-                0x000023c4       0x10 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x000023c4                MET_Can_Protocol_returnCommandError
+                0x000027f4       0x10 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x000027f4                MET_Can_Protocol_returnCommandError
 
-.text.MET_Can_Protocol_returnCommandAborted%103
-                0x000023d4       0x10
+.text.MET_Can_Protocol_returnCommandAborted%104
+                0x00002804       0x10
  .text.MET_Can_Protocol_returnCommandAborted
-                0x000023d4       0x10 build/default/production/_ext/1894469536/MET_can_protocol.o
-                0x000023d4                MET_Can_Protocol_returnCommandAborted
+                0x00002804       0x10 build/default/production/_ext/1894469536/MET_can_protocol.o
+                0x00002804                MET_Can_Protocol_returnCommandAborted
 
-.text.ADC1_ConversionResultGet%104
-                0x000023e4       0x10
+.text.ADC1_ConversionResultGet%105
+                0x00002814       0x10
  .text.ADC1_ConversionResultGet
-                0x000023e4       0x10 build/default/production/_ext/60163342/plib_adc1.o
-                0x000023e4                ADC1_ConversionResultGet
+                0x00002814       0x10 build/default/production/_ext/60163342/plib_adc1.o
+                0x00002814                ADC1_ConversionResultGet
 
-.text.CAN0_TxCallbackRegister%105
-                0x000023f4       0x10
+.text.CAN0_TxCallbackRegister%106
+                0x00002824       0x10
  .text.CAN0_TxCallbackRegister
-                0x000023f4       0x10 build/default/production/_ext/60165182/plib_can0.o
-                0x000023f4                CAN0_TxCallbackRegister
+                0x00002824       0x10 build/default/production/_ext/60165182/plib_can0.o
+                0x00002824                CAN0_TxCallbackRegister
 
-.rodata%106     0x00002404       0x10
- .rodata        0x00002404       0x10 build/default/production/_ext/60165182/plib_can0.o
+.rodata%107     0x00002834       0x10
+ .rodata        0x00002834       0x10 build/default/production/_ext/60165182/plib_can0.o
 
-.text.NVMCTRL_Initialize%107
-                0x00002414       0x10
+.text.NVMCTRL_Initialize%108
+                0x00002844       0x10
  .text.NVMCTRL_Initialize
-                0x00002414       0x10 build/default/production/_ext/1593096446/plib_nvmctrl.o
-                0x00002414                NVMCTRL_Initialize
+                0x00002844       0x10 build/default/production/_ext/1593096446/plib_nvmctrl.o
+                0x00002844                NVMCTRL_Initialize
 
-.text.NVMCTRL_SmartEEPROM_IsBusy%108
-                0x00002424       0x10
+.text.NVMCTRL_SmartEEPROM_IsBusy%109
+                0x00002854       0x10
  .text.NVMCTRL_SmartEEPROM_IsBusy
-                0x00002424       0x10 build/default/production/_ext/1593096446/plib_nvmctrl.o
-                0x00002424                NVMCTRL_SmartEEPROM_IsBusy
+                0x00002854       0x10 build/default/production/_ext/1593096446/plib_nvmctrl.o
+                0x00002854                NVMCTRL_SmartEEPROM_IsBusy
 
-.text.ADC1_CallbackRegister%109
-                0x00002434        0xc
+.text.ADC1_CallbackRegister%110
+                0x00002864        0xc
  .text.ADC1_CallbackRegister
-                0x00002434        0xc build/default/production/_ext/60163342/plib_adc1.o
-                0x00002434                ADC1_CallbackRegister
+                0x00002864        0xc build/default/production/_ext/60163342/plib_adc1.o
+                0x00002864                ADC1_CallbackRegister
 
-.text.RTC_Timer32CallbackRegister%110
-                0x00002440        0xc
+.text.RTC_Timer32CallbackRegister%111
+                0x00002870        0xc
  .text.RTC_Timer32CallbackRegister
-                0x00002440        0xc build/default/production/_ext/60180175/plib_rtc_timer.o
-                0x00002440                RTC_Timer32CallbackRegister
+                0x00002870        0xc build/default/production/_ext/60180175/plib_rtc_timer.o
+                0x00002870                RTC_Timer32CallbackRegister
 
-.text.SERCOM4_SPI_Write%111
-                0x0000244c        0xc
+.text.SERCOM4_SPI_Write%112
+                0x0000287c        0xc
  .text.SERCOM4_SPI_Write
-                0x0000244c        0xc build/default/production/_ext/17022449/plib_sercom4_spi_master.o
-                0x0000244c                SERCOM4_SPI_Write
+                0x0000287c        0xc build/default/production/_ext/17022449/plib_sercom4_spi_master.o
+                0x0000287c                SERCOM4_SPI_Write
 
-.text.ApplicationProtocolLoop%112
-                0x00002458        0x8
+.text.ApplicationProtocolLoop%113
+                0x00002888        0x8
  .text.ApplicationProtocolLoop
-                0x00002458        0x8 build/default/production/_ext/1042908558/protocol.o
-                0x00002458                ApplicationProtocolLoop
+                0x00002888        0x8 build/default/production/_ext/1042908558/protocol.o
+                0x00002888                ApplicationProtocolLoop
 
-.rodata.can0StdFilter%113
-                0x00002460        0x8
+.rodata.can0StdFilter%114
+                0x00002890        0x8
  .rodata.can0StdFilter
-                0x00002460        0x8 build/default/production/_ext/60165182/plib_can0.o
+                0x00002890        0x8 build/default/production/_ext/60165182/plib_can0.o
 
-.text.__dummy_decompress%114
-                0x000019f4        0x4
+.text.__dummy_decompress%115
+                0x00000a5c        0x4
  .text.__dummy_decompress
-                0x000019f4        0x4 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
-                0x000019f4                __dinit_decompress
-                0x000019f4                __dinit_copy_val_data
-                0x000019f4                __dinit_copy_emb
+                0x00000a5c        0x4 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+                0x00000a5c                __dinit_decompress
+                0x00000a5c                __dinit_copy_val_data
+                0x00000a5c                __dinit_copy_emb
 
-.text.ADC15msCallback%115
-                0x00001dda        0x2
+.text.ADC15msCallback%116
+                0x00002242        0x2
  .text.ADC15msCallback
-                0x00001dda        0x2 build/default/production/_ext/659850406/adc.o
-                0x00001dda                ADC15msCallback
+                0x00002242        0x2 build/default/production/_ext/659850406/adc.o
+                0x00002242                ADC15msCallback
 
-.text.EVSYS_Initialize%116
-                0x0000208a        0x2
+.text.EVSYS_Initialize%117
+                0x000024ba        0x2
  .text.EVSYS_Initialize
-                0x0000208a        0x2 build/default/production/_ext/1986646378/plib_evsys.o
-                0x0000208a                EVSYS_Initialize
+                0x000024ba        0x2 build/default/production/_ext/1986646378/plib_evsys.o
+                0x000024ba                EVSYS_Initialize
 
-.text.Dummy_Handler%117
-                0x00002262        0x2
+.text.Dummy_Handler%118
+                0x00002692        0x2
  .text.Dummy_Handler
-                0x00002262        0x2 build/default/production/_ext/1171490990/interrupts.o
-                0x00002262                EIC_EXTINT_9_Handler
-                0x00002262                TCC0_MC5_Handler
-                0x00002262                SVCall_Handler
-                0x00002262                SERCOM0_2_Handler
-                0x00002262                USB_SOF_HSOF_Handler
-                0x00002262                TCC4_OTHER_Handler
-                0x00002262                TCC2_MC2_Handler
-                0x00002262                EVSYS_0_Handler
-                0x00002262                TRNG_Handler
-                0x00002262                TC2_Handler
-                0x00002262                USB_TRCPT0_Handler
-                0x00002262                DAC_OTHER_Handler
-                0x00002262                AC_Handler
-                0x00002262                DAC_EMPTY_0_Handler
-                0x00002262                DMAC_OTHER_Handler
-                0x00002262                EIC_EXTINT_5_Handler
-                0x00002262                SERCOM3_1_Handler
-                0x00002262                SysTick_Handler
-                0x00002262                SERCOM4_OTHER_Handler
-                0x00002262                SERCOM3_2_Handler
-                0x00002262                EIC_EXTINT_6_Handler
-                0x00002262                PendSV_Handler
-                0x00002262                TCC4_MC0_Handler
-                0x00002262                EVSYS_3_Handler
-                0x00002262                QSPI_Handler
-                0x00002262                TCC2_MC0_Handler
-                0x00002262                PDEC_OTHER_Handler
-                0x00002262                TCC3_MC0_Handler
-                0x00002262                PDEC_MC1_Handler
-                0x00002262                TCC2_MC1_Handler
-                0x00002262                OSCCTRL_XOSC1_Handler
-                0x00002262                PDEC_MC0_Handler
-                0x00002262                EIC_EXTINT_4_Handler
-                0x00002262                EIC_EXTINT_7_Handler
-                0x00002262                SERCOM0_OTHER_Handler
-                0x00002262                EVSYS_OTHER_Handler
-                0x00002262                SERCOM0_0_Handler
-                0x00002262                SERCOM4_0_Handler
-                0x00002262                TCC1_MC0_Handler
-                0x00002262                SERCOM1_OTHER_Handler
-                0x00002262                TCC2_OTHER_Handler
-                0x00002262                EIC_EXTINT_11_Handler
-                0x00002262                SUPC_BODDET_Handler
-                0x00002262                EIC_EXTINT_14_Handler
-                0x00002262                OSC32KCTRL_Handler
-                0x00002262                EVSYS_1_Handler
-                0x00002262                TCC4_MC1_Handler
-                0x00002262                DMAC_0_Handler
-                0x00002262                SUPC_OTHER_Handler
-                0x00002262                WDT_Handler
-                0x00002262                EIC_EXTINT_15_Handler
-                0x00002262                EIC_EXTINT_1_Handler
-                0x00002262                TCC3_MC1_Handler
-                0x00002262                SERCOM5_0_Handler
-                0x00002262                TC4_Handler
-                0x00002262                TC1_Handler
-                0x00002262                TCC1_MC1_Handler
-                0x00002262                EIC_EXTINT_0_Handler
-                0x00002262                TCC1_OTHER_Handler
-                0x00002262                PAC_Handler
-                0x00002262                SERCOM4_1_Handler
-                0x00002262                TC3_Handler
-                0x00002262                Dummy_Handler
-                0x00002262                DAC_RESRDY_0_Handler
-                0x00002262                SERCOM5_1_Handler
-                0x00002262                DMAC_2_Handler
-                0x00002262                TCC0_MC4_Handler
-                0x00002262                USB_TRCPT1_Handler
-                0x00002262                SERCOM0_1_Handler
-                0x00002262                TCC0_MC3_Handler
-                0x00002262                EIC_EXTINT_12_Handler
-                0x00002262                OSCCTRL_DPLL0_Handler
-                0x00002262                SERCOM5_OTHER_Handler
-                0x00002262                PM_Handler
-                0x00002262                OSCCTRL_DFLL_Handler
-                0x00002262                DAC_RESRDY_1_Handler
-                0x00002262                DMAC_1_Handler
-                0x00002262                USB_OTHER_Handler
-                0x00002262                CAN1_Handler
-                0x00002262                TCC0_OTHER_Handler
-                0x00002262                EIC_EXTINT_10_Handler
-                0x00002262                TCC1_MC3_Handler
-                0x00002262                OSCCTRL_XOSC0_Handler
-                0x00002262                TCC0_MC0_Handler
-                0x00002262                EIC_EXTINT_2_Handler
-                0x00002262                SDHC0_Handler
-                0x00002262                SERCOM1_1_Handler
-                0x00002262                I2S_Handler
-                0x00002262                PCC_Handler
-                0x00002262                TCC3_OTHER_Handler
-                0x00002262                EIC_EXTINT_13_Handler
-                0x00002262                SERCOM1_0_Handler
-                0x00002262                PUKCC_Handler
-                0x00002262                SERCOM2_1_Handler
-                0x00002262                SERCOM1_2_Handler
-                0x00002262                SERCOM3_0_Handler
-                0x00002262                SERCOM4_2_Handler
-                0x00002262                TCC1_MC2_Handler
-                0x00002262                NVMCTRL_1_Handler
-                0x00002262                SERCOM5_2_Handler
-                0x00002262                SERCOM2_2_Handler
-                0x00002262                DAC_EMPTY_1_Handler
-                0x00002262                ADC1_OTHER_Handler
-                0x00002262                OSCCTRL_DPLL1_Handler
-                0x00002262                EIC_EXTINT_3_Handler
-                0x00002262                SERCOM3_OTHER_Handler
-                0x00002262                EIC_EXTINT_8_Handler
-                0x00002262                NVMCTRL_0_Handler
-                0x00002262                ADC0_OTHER_Handler
-                0x00002262                MCLK_Handler
-                0x00002262                EVSYS_2_Handler
-                0x00002262                SERCOM2_OTHER_Handler
-                0x00002262                FREQM_Handler
-                0x00002262                TC0_Handler
-                0x00002262                TCC0_MC1_Handler
-                0x00002262                DMAC_3_Handler
-                0x00002262                RAMECC_Handler
-                0x00002262                TC5_Handler
-                0x00002262                SERCOM2_0_Handler
-                0x00002262                AES_Handler
-                0x00002262                ICM_Handler
-                0x00002262                TCC0_MC2_Handler
+                0x00002692        0x2 build/default/production/_ext/1171490990/interrupts.o
+                0x00002692                EIC_EXTINT_9_Handler
+                0x00002692                TCC0_MC5_Handler
+                0x00002692                SVCall_Handler
+                0x00002692                SERCOM0_2_Handler
+                0x00002692                USB_SOF_HSOF_Handler
+                0x00002692                TCC4_OTHER_Handler
+                0x00002692                TCC2_MC2_Handler
+                0x00002692                EVSYS_0_Handler
+                0x00002692                TRNG_Handler
+                0x00002692                TC2_Handler
+                0x00002692                USB_TRCPT0_Handler
+                0x00002692                DAC_OTHER_Handler
+                0x00002692                AC_Handler
+                0x00002692                DAC_EMPTY_0_Handler
+                0x00002692                DMAC_OTHER_Handler
+                0x00002692                EIC_EXTINT_5_Handler
+                0x00002692                SERCOM3_1_Handler
+                0x00002692                SysTick_Handler
+                0x00002692                SERCOM4_OTHER_Handler
+                0x00002692                SERCOM3_2_Handler
+                0x00002692                EIC_EXTINT_6_Handler
+                0x00002692                PendSV_Handler
+                0x00002692                TCC4_MC0_Handler
+                0x00002692                EVSYS_3_Handler
+                0x00002692                QSPI_Handler
+                0x00002692                TCC2_MC0_Handler
+                0x00002692                PDEC_OTHER_Handler
+                0x00002692                TCC3_MC0_Handler
+                0x00002692                PDEC_MC1_Handler
+                0x00002692                TCC2_MC1_Handler
+                0x00002692                OSCCTRL_XOSC1_Handler
+                0x00002692                PDEC_MC0_Handler
+                0x00002692                EIC_EXTINT_4_Handler
+                0x00002692                EIC_EXTINT_7_Handler
+                0x00002692                SERCOM0_OTHER_Handler
+                0x00002692                EVSYS_OTHER_Handler
+                0x00002692                SERCOM0_0_Handler
+                0x00002692                SERCOM4_0_Handler
+                0x00002692                TCC1_MC0_Handler
+                0x00002692                SERCOM1_OTHER_Handler
+                0x00002692                TCC2_OTHER_Handler
+                0x00002692                EIC_EXTINT_11_Handler
+                0x00002692                SUPC_BODDET_Handler
+                0x00002692                EIC_EXTINT_14_Handler
+                0x00002692                OSC32KCTRL_Handler
+                0x00002692                EVSYS_1_Handler
+                0x00002692                TCC4_MC1_Handler
+                0x00002692                DMAC_0_Handler
+                0x00002692                SUPC_OTHER_Handler
+                0x00002692                WDT_Handler
+                0x00002692                EIC_EXTINT_15_Handler
+                0x00002692                EIC_EXTINT_1_Handler
+                0x00002692                TCC3_MC1_Handler
+                0x00002692                SERCOM5_0_Handler
+                0x00002692                TC4_Handler
+                0x00002692                TC1_Handler
+                0x00002692                TCC1_MC1_Handler
+                0x00002692                EIC_EXTINT_0_Handler
+                0x00002692                TCC1_OTHER_Handler
+                0x00002692                PAC_Handler
+                0x00002692                SERCOM4_1_Handler
+                0x00002692                TC3_Handler
+                0x00002692                Dummy_Handler
+                0x00002692                DAC_RESRDY_0_Handler
+                0x00002692                SERCOM5_1_Handler
+                0x00002692                DMAC_2_Handler
+                0x00002692                TCC0_MC4_Handler
+                0x00002692                USB_TRCPT1_Handler
+                0x00002692                SERCOM0_1_Handler
+                0x00002692                TCC0_MC3_Handler
+                0x00002692                EIC_EXTINT_12_Handler
+                0x00002692                OSCCTRL_DPLL0_Handler
+                0x00002692                SERCOM5_OTHER_Handler
+                0x00002692                PM_Handler
+                0x00002692                OSCCTRL_DFLL_Handler
+                0x00002692                DAC_RESRDY_1_Handler
+                0x00002692                DMAC_1_Handler
+                0x00002692                USB_OTHER_Handler
+                0x00002692                CAN1_Handler
+                0x00002692                TCC0_OTHER_Handler
+                0x00002692                EIC_EXTINT_10_Handler
+                0x00002692                TCC1_MC3_Handler
+                0x00002692                OSCCTRL_XOSC0_Handler
+                0x00002692                TCC0_MC0_Handler
+                0x00002692                EIC_EXTINT_2_Handler
+                0x00002692                SDHC0_Handler
+                0x00002692                SERCOM1_1_Handler
+                0x00002692                I2S_Handler
+                0x00002692                PCC_Handler
+                0x00002692                TCC3_OTHER_Handler
+                0x00002692                EIC_EXTINT_13_Handler
+                0x00002692                SERCOM1_0_Handler
+                0x00002692                PUKCC_Handler
+                0x00002692                SERCOM2_1_Handler
+                0x00002692                SERCOM1_2_Handler
+                0x00002692                SERCOM3_0_Handler
+                0x00002692                SERCOM4_2_Handler
+                0x00002692                TCC1_MC2_Handler
+                0x00002692                NVMCTRL_1_Handler
+                0x00002692                SERCOM5_2_Handler
+                0x00002692                SERCOM2_2_Handler
+                0x00002692                DAC_EMPTY_1_Handler
+                0x00002692                ADC1_OTHER_Handler
+                0x00002692                OSCCTRL_DPLL1_Handler
+                0x00002692                EIC_EXTINT_3_Handler
+                0x00002692                SERCOM3_OTHER_Handler
+                0x00002692                EIC_EXTINT_8_Handler
+                0x00002692                NVMCTRL_0_Handler
+                0x00002692                ADC0_OTHER_Handler
+                0x00002692                MCLK_Handler
+                0x00002692                EVSYS_2_Handler
+                0x00002692                SERCOM2_OTHER_Handler
+                0x00002692                FREQM_Handler
+                0x00002692                TC0_Handler
+                0x00002692                TCC0_MC1_Handler
+                0x00002692                DMAC_3_Handler
+                0x00002692                RAMECC_Handler
+                0x00002692                TC5_Handler
+                0x00002692                SERCOM2_0_Handler
+                0x00002692                AES_Handler
+                0x00002692                ICM_Handler
+                0x00002692                TCC0_MC2_Handler
 
-.text.NonMaskableInt_Handler%118
-                0x000022a2        0x2
+.text.NonMaskableInt_Handler%119
+                0x000026d2        0x2
  .text.NonMaskableInt_Handler
-                0x000022a2        0x2 build/default/production/_ext/1171490990/exceptions.o
-                0x000022a2                NonMaskableInt_Handler
+                0x000026d2        0x2 build/default/production/_ext/1171490990/exceptions.o
+                0x000026d2                NonMaskableInt_Handler
 
-.text.HardFault_Handler%119
-                0x00002312        0x2
+.text.HardFault_Handler%120
+                0x00002742        0x2
  .text.HardFault_Handler
-                0x00002312        0x2 build/default/production/_ext/1171490990/exceptions.o
-                0x00002312                HardFault_Handler
+                0x00002742        0x2 build/default/production/_ext/1171490990/exceptions.o
+                0x00002742                HardFault_Handler
 
-.text.DebugMonitor_Handler%120
-                0x000023c2        0x2
+.text.DebugMonitor_Handler%121
+                0x000027f2        0x2
  .text.DebugMonitor_Handler
-                0x000023c2        0x2 build/default/production/_ext/1171490990/exceptions.o
-                0x000023c2                DebugMonitor_Handler
+                0x000027f2        0x2 build/default/production/_ext/1171490990/exceptions.o
+                0x000027f2                DebugMonitor_Handler
 
-.text.MemoryManagement_Handler%121
-                0x00002468        0x2
+.text.MemoryManagement_Handler%122
+                0x00002898        0x2
  .text.MemoryManagement_Handler
-                0x00002468        0x2 build/default/production/_ext/1171490990/exceptions.o
-                0x00002468                MemoryManagement_Handler
+                0x00002898        0x2 build/default/production/_ext/1171490990/exceptions.o
+                0x00002898                MemoryManagement_Handler
 
-.text.BusFault_Handler%122
-                0x0000246a        0x2
+.text.BusFault_Handler%123
+                0x0000289a        0x2
  .text.BusFault_Handler
-                0x0000246a        0x2 build/default/production/_ext/1171490990/exceptions.o
-                0x0000246a                BusFault_Handler
+                0x0000289a        0x2 build/default/production/_ext/1171490990/exceptions.o
+                0x0000289a                BusFault_Handler
 
-.text.UsageFault_Handler%123
-                0x0000246c        0x2
+.text.UsageFault_Handler%124
+                0x0000289c        0x2
  .text.UsageFault_Handler
-                0x0000246c        0x2 build/default/production/_ext/1171490990/exceptions.o
-                0x0000246c                UsageFault_Handler
+                0x0000289c        0x2 build/default/production/_ext/1171490990/exceptions.o
+                0x0000289c                UsageFault_Handler
 
-.text.Dummy_App_Func%124
-                0x0000246e        0x2
+.text.Dummy_App_Func%125
+                0x0000289e        0x2
  .text.Dummy_App_Func
-                0x0000246e        0x2 build/default/production/_ext/1171490990/startup_xc32.o
-                0x0000246e                _on_reset
-                0x0000246e                _on_bootstrap
-                0x0000246e                __xc32_on_reset
-                0x0000246e                Dummy_App_Func
-                0x0000246e                __xc32_on_bootstrap
+                0x0000289e        0x2 build/default/production/_ext/1171490990/startup_xc32.o
+                0x0000289e                _on_reset
+                0x0000289e                _on_bootstrap
+                0x0000289e                __xc32_on_reset
+                0x0000289e                Dummy_App_Func
+                0x0000289e                __xc32_on_bootstrap
 
-.text.__dummy_init_tls%125
-                0x00002470        0x2
+.text.__dummy_init_tls%126
+                0x000028a0        0x2
  .text.__dummy_init_tls
-                0x00002470        0x2 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
-                0x00002470                xc32_init_tls
+                0x000028a0        0x2 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+                0x000028a0                xc32_init_tls
 
-.text.__dummy%126
-                0x00002472        0x2
- .text.__dummy  0x00002472        0x2 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
-                0x00002472                __init_stdio
-                0x00002472                __init_host
+.text.__dummy%127
+                0x000028a2        0x2
+ .text.__dummy  0x000028a2        0x2 D:/Microchip/xc32/v5.00/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-musl.a(__libc_start_main.o)
+                0x000028a2                __init_stdio
+                0x000028a2                __init_host

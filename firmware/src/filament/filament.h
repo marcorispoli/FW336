@@ -18,13 +18,15 @@
 
 
 #define MAX_SELECTABLE_CURRENT_mA   5000 //!< Mas RMS selctable current
-#define DAC_REFERENCE               1165 //!< DAC value corresponding to 2.5A RMS
-#define ImA_REFERENCE               2000 //!< Current Reference in mA
+#define DAC_CALIB_REFERENCE         1165 //!< DAC Initial Reference during calibration process
+#define FIL_CALIB_REFERENCE         2000 //!< Current Reference in mA
+#define MAX_DAC_REFERENCE           1500 //!< Maximum dac accepted fo the calibration 
+
 #define KEEPING_CURRENT             2000 //!< The RMS current for the Keeping mode
 #define INITIAL_WARMUP_CURRENT_ma   500  //!< The initial value of the ramp current if the filament is off
 #define CURRENT_RAMP                30   //!< 2000 mA in 1 second
 #define ABSOLUTE_RMS_CURRENT        5000 //!< This is the absolute maximum current allowable
-#define DETECTION_CURRENT           1000  //!< This is the current applied to the detecting filament
+//#define DETECTION_CURRENT           1000  //!< This is the current applied to the detecting filament
 
 typedef enum filstat{
     FILSTAT_OFF = 0,		//!< The filament is off
@@ -41,37 +43,43 @@ typedef enum filcmd{
             
 }FILCMD_t;
 
-typedef enum filsel{
-    FILSEL_AS=0, //!< Filament A Small selected
-    FILSEL_AL, //!< Filament A Large selected       
-    FILSEL_BS, //!< Filament B Small selected
-    FILSEL_BL,  //!< Filament B Large selected    
-    FILSEL_COUNT        
-}FILSEL_t;
+typedef enum filcode_struct{
+    FILSEL_AS=0, //!< Filament A Small
+    FILSEL_AL, //!< Filament A Large        
+    FILSEL_BS, //!< Filament B Small 
+    FILSEL_BL,  //!< Filament B Large             
+}FILCODE_t;
 
-
-typedef struct fildgn{    
-    unsigned char  detected:1;
-    unsigned char  calibrated:1;    
+typedef struct fildgn_struct{     
+    unsigned char  detected:1; 
     unsigned char  low_current:1;
     unsigned char  high_current:1;    
-    unsigned char  max_current:1;    
+    unsigned char  max_current:1;        
     unsigned char  filament_open:1;
-    unsigned char  spare:1;
+    unsigned char  spare:2;
     unsigned char  fault:1;
 }FILDGN_t;
 
-typedef struct focus_struct{    
-   FILSEL_t     code;
-   FILDGN_t*    fildgn_ptr;
-   FILDGN_t     filas;
-   FILDGN_t     filal;
-   FILDGN_t     filbs;
-   FILDGN_t     filbl;
+typedef struct focus{    
+    FILDGN_t     status;    //!< This is the status of the focus 
+    
+    
 }FOCUS_t;
 
+typedef struct calib_struct{    
+    bool         calibration_error; //!< The DAC is tool high for the current calibration
+    
+    // Sezione dedicata alla calibrazione
+    unsigned short dac;  //!< Higher dac value in calibration
+    unsigned short fil;  //!< Higher filament value in calibration
+    unsigned short max_target_current;//!< This is the maximum target current selectable with this calibration
+    
+    unsigned short selected_ref_dac;
+    unsigned short selected_ref_current;
+}CALIB_t;
+
 typedef struct filseq{
-    FILSEL_t       focus;    
+    FILCODE_t focus; 
     unsigned char  step;
     unsigned char  delay;
     unsigned short target_current; 
@@ -89,12 +97,13 @@ typedef struct sync_struct{
 
 typedef struct filament_struct{
     FILSTAT_t status;
-    FOCUS_t   focus;
+    FILCODE_t focus_selected; 
+    FOCUS_t   focus_data[4];
+    CALIB_t   calibration;
     FILCMD_t  command;
     FILSEQ_t  sequence;
     _SYNC_t   sync;
-    
-    unsigned short rms_current; 
+   
 }_FILAMENT_t;
 
 
@@ -113,7 +122,7 @@ ext void FilamentInit (void);
 ext void Filament15msCallback(void);
 
 ext bool FilamentSetTarget(unsigned short target_current, unsigned short timeout_ms);
-ext bool FilamentSelect(FILSEL_t focus, bool warmup);
+ext bool FilamentSelect(FILCODE_t selection, bool warmup);
 ext bool FilamentSetDetection(void);
 ext bool FilamentSyncSetMode(bool stat, unsigned short ma, unsigned short ms);
 ext void FilamentOff(void);

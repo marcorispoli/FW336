@@ -43,7 +43,8 @@
 
 
 typedef struct adc_struct{
-    volatile unsigned short rms_ifil; //!< Filament RMS current, mA unit
+    volatile unsigned short ref_ifil; //!< Filament current at the reference test point ( mean value of the filament current))
+    volatile unsigned short rms_ifil; //!< Filament RMS current, mA unit     
     volatile unsigned short rms_vfil; //!< Filament RMS Voltage, 0.1V unit
 }_ADC_t;
 

@@ -144,7 +144,7 @@ typedef enum{
         unsigned char fault:1;//!< A fault condition is present       
         unsigned char d2:6;
         
-        unsigned char d3;     //!< Filament RMS Voltage, 0.1V unit
+        unsigned char d3;    
     }FILAMENT_STATUS_t;
     
     typedef struct {
