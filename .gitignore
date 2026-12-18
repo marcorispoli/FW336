@@ -1,12 +1,16 @@
 
+
 *.cof
 *.o
 *.d
 *.err
 *.lst
 **/html
-firmware/doc/html/**
-firmware/FW335.X/build/**
-firmware/FW335.X/debug/**
-firmware/FW335.X/dist/**
-firmware/FW335.X/.generated_files/**
+**/build
+**/debug
+**/dist
+**/.generated_files
+**/nbproject/private/
+**/nbproject/Makefile-*
+**/nbproject/Package-*
+**/Makefile
