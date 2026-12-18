@@ -16,13 +16,15 @@
 #endif
 
 
-
-#define MAX_SELECTABLE_CURRENT_mA   5000 //!< Mas RMS selctable current
 #define DAC_CALIB_REFERENCE         1165 //!< DAC Initial Reference during calibration process
 #define FIL_CALIB_REFERENCE         2000 //!< Current Reference in mA
-#define MAX_DAC_REFERENCE           1500 //!< Maximum dac accepted fo the calibration 
+#define MAX_DAC_REFERENCE           2500 //!< Maximum dac accepted fo the calibration 
 
 #define KEEPING_CURRENT             2000 //!< The RMS current for the Keeping mode
+#define KEEPING_CURRENT_HIGH        3000 //!< The Keeping measured reference current causing a Fault condition 
+#define KEEPING_CURRENT_AUTO_HIGH   2050 //!< La corrente RMS per la modalità Mantenimento
+#define KEEPING_CURRENT_AUTO_LOW    1950 //!< La corrente RMS per la modalità Mantenimento
+
 #define INITIAL_WARMUP_CURRENT_ma   500  //!< The initial value of the ramp current if the filament is off
 #define CURRENT_RAMP                30   //!< 2000 mA in 1 second
 #define ABSOLUTE_RMS_CURRENT        5000 //!< This is the absolute maximum current allowable
@@ -51,13 +53,12 @@ typedef enum filcode_struct{
 }FILCODE_t;
 
 typedef struct fildgn_struct{     
-    unsigned char  detected:1; 
-    unsigned char  low_current:1;
-    unsigned char  high_current:1;    
+    unsigned char  detected:1;     
     unsigned char  max_current:1;        
+    unsigned char  high_current:1;    
     unsigned char  filament_open:1;
-    unsigned char  spare:2;
-    unsigned char  fault:1;
+    unsigned char  low_current:1;
+    unsigned char  spare:3;    
 }FILDGN_t;
 
 typedef struct focus{    
@@ -73,6 +74,7 @@ typedef struct calib_struct{
     unsigned short dac;  //!< Higher dac value in calibration
     unsigned short fil;  //!< Higher filament value in calibration
     unsigned short max_target_current;//!< This is the maximum target current selectable with this calibration
+    unsigned short current_resolution;//!< This is the maximum target current selectable with this calibration
     
     unsigned short selected_ref_dac;
     unsigned short selected_ref_current;

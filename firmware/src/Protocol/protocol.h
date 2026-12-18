@@ -63,7 +63,7 @@ typedef struct {
 /// Protocol Definition Data
 typedef enum{
     MET_CAN_APP_DEVICE_ID    =  0x18,      //!< Application DEVICE CAN Id address
-    MET_CAN_STATUS_REGISTERS =  3,        //!< Defines the total number of implemented STATUS registers 
+    MET_CAN_STATUS_REGISTERS =  5,        //!< Defines the total number of implemented STATUS registers 
     MET_CAN_DATA_REGISTERS   =  0,        //!< Defines the total number of implemented Application DATA registers 
     MET_CAN_PARAM_REGISTERS  =  0         //!< Defines the total number of implemented PARAMETER registers 
 }PROTOCOL_DEFINITION_DATA_t;
@@ -132,6 +132,8 @@ typedef enum{
     FILAMENT_STATUS_IDX = 0,    //!< This is the System general data status register     
     FILAMENT_MONITOR_IDX,       //!< This is the Filament monitor register
     FILAMENT_DGN_IDX,           //!< Filament Diagnosys
+    FILAMENT_CALIB_IDX,         //!< Filament Calibration Data
+    FILAMENT_RESOLUT_IDX        //!< Filament Resolution Data
 }STATUS_INDEX_t;
 
     typedef struct {
@@ -148,13 +150,28 @@ typedef enum{
     }FILAMENT_STATUS_t;
     
     typedef struct {
-        const unsigned char idx; //!< Address constant 
-        
+        const unsigned char idx; //!< Address constant         
         unsigned char rms_ifilL; //!< Filament RMS Current, mA unit
         unsigned char rms_ifilH; //!< Filament RMS Current, mA unit
         unsigned char rms_voltL;    //!< Filament RMS Voltage, mV unit
         unsigned char rms_voltH;    //!< Filament RMS Voltage, mV unit
     }FILAMENT_MONITOR_t;
+    
+    typedef struct {
+        const unsigned char idx; //!< Address constant         
+        unsigned char dacL;  //!< Higher dac value in calibration
+        unsigned char dacH;  //!< Higher dac value in calibration
+        unsigned char filL;  //!< Higher filament value in calibration
+        unsigned char filH;  //!< Higher filament value in calibration
+    }FILAMENT_CALIBRATION_t;
+    
+    typedef struct {
+        const unsigned char idx; //!< Address constant         
+        unsigned char max_target_currentL;//!< This is the maximum target current selectable with this calibration
+        unsigned char max_target_currentH;//!< This is the maximum target current selectable with this calibration
+        unsigned char current_resolutionL;//!< This is the maximum target current selectable with this calibration
+        unsigned char current_resolutionH;//!< This is the maximum target current selectable with this calibration
+    }FILAMENT_RESOLUTION_t;
     
      typedef struct {
         const unsigned char idx; //!< Address constant 
@@ -170,11 +187,14 @@ typedef enum{
         FILAMENT_STATUS_t FilamentStatusRegister = {.idx=FILAMENT_STATUS_IDX};
         FILAMENT_MONITOR_t FilamentMonitorRegister = {.idx=FILAMENT_MONITOR_IDX};
         FILAMENT_DGN_t FilamentDgnRegister = {.idx=FILAMENT_DGN_IDX};
-        
+        FILAMENT_CALIBRATION_t FilamentCalibRegister = {.idx=FILAMENT_CALIB_IDX};
+        FILAMENT_RESOLUTION_t FilamentResolutRegister = {.idx=FILAMENT_RESOLUT_IDX};
     #else
         extern FILAMENT_STATUS_t FilamentStatusRegister;
         extern FILAMENT_MONITOR_t FilamentMonitorRegister;
         extern FILAMENT_DGN_t FilamentDgnRegister;
+        extern FILAMENT_CALIBRATION_t FilamentCalibRegister;
+        extern FILAMENT_RESOLUTION_t FilamentResolutRegister;
     #endif  
         
         
